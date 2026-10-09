@@ -1,0 +1,1115 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>造林｜一個人、四段車程，與一片還沒長出來的森林</title>
+<meta name="description" content="吳大樹｜BNI 執行董事 × AI 實踐者 × 職業培訓講師。十二章漫畫式長篇敘事，從「認知的牢籠」到「人是環境的產物」，記錄一位教練十多年來對商務團隊與人性的深層剖析。">
+<meta property="og:title" content="造林｜一個人、四段車程，與一片還沒長出來的森林">
+<meta property="og:description" content="話術可以被複製，一片森林不行。十二章，關於夢想、紀律與人性的商務敘事。">
+<meta property="og:image" content="panels/og.jpg">
+<meta property="og:type" content="article">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600;700;900&family=Noto+Sans+TC:wght@300;400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0a0a0c;
+  --ink-2:#121216;
+  --ink-3:#1b1b21;
+  --paper:#f2ede3;
+  --paper-2:#e6dfd1;
+  --text:#e8e4dc;
+  --muted:#9a948a;
+  --gold:#c9a227;
+  --gold-soft:#e0c16a;
+  --blood:#bf3226;
+  --rule:rgba(233,228,220,.14);
+  --serif:"Noto Serif TC", "Songti TC", serif;
+  --sans:"Noto Sans TC", "PingFang TC", sans-serif;
+  --mono:"IBM Plex Mono", ui-monospace, monospace;
+  --maxw:1180px;
+  --measure:26em;
+  /* 全站字級下限：不得小於首頁副標 */
+  --fs-floor:clamp(19px,2.6vw,27px);
+  --fs-mid:clamp(22px,2.9vw,30px);
+  --fs-big:clamp(25px,3.4vw,36px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{
+  margin:0;background:var(--ink);color:var(--text);
+  font-family:var(--sans);font-weight:330;font-size:var(--fs-floor);line-height:1.92;
+  -webkit-font-smoothing:antialiased;
+  background-image:
+    radial-gradient(900px 500px at 12% -5%, rgba(201,162,39,.07), transparent 60%),
+    radial-gradient(700px 400px at 95% 12%, rgba(64,96,140,.10), transparent 65%);
+  background-attachment:fixed;
+}
+body::after{
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:9;opacity:.035;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/></filter><rect width='120' height='120' filter='url(%23n)'/></svg>");
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--gold-soft)}
+::selection{background:var(--gold);color:#12100a}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:2px}
+
+/* ---------- chrome ---------- */
+.progress{position:fixed;top:0;left:0;height:2px;width:0;background:linear-gradient(90deg,var(--gold),var(--gold-soft));z-index:60}
+.topbar{
+  position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;
+  gap:16px;padding:10px clamp(14px,4vw,34px);
+  background:linear-gradient(180deg,rgba(10,10,12,.92),rgba(10,10,12,0));
+  backdrop-filter:blur(6px);transition:opacity .3s ease;
+}
+.topbar__brand{font-family:var(--serif);font-weight:700;font-size:var(--fs-floor);letter-spacing:.08em;color:var(--text);text-decoration:none;white-space:nowrap}
+.topbar__brand b{color:var(--gold-soft);font-weight:500;font-family:var(--mono);font-size:1em;letter-spacing:.06em;text-transform:uppercase}
+.tocbtn{
+  font-family:var(--sans);font-weight:500;font-size:var(--fs-floor);letter-spacing:.08em;
+  background:rgba(10,10,12,.55);color:var(--text);border:1px solid var(--rule);border-radius:999px;
+  padding:8px 22px;cursor:pointer;transition:border-color .2s,color .2s;white-space:nowrap
+}
+@media(max-width:900px){.topbar__brand b,.tocbtn .lat{display:none}}
+.tocbtn:hover{border-color:var(--gold);color:var(--gold-soft)}
+
+.toc{position:fixed;inset:0;z-index:70;background:#060608;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);display:none;overflow:auto;padding:84px clamp(18px,6vw,60px) 60px}
+.toc[open]{display:block}
+.toc__close{position:absolute;top:18px;right:clamp(14px,4vw,34px)}
+.toc h2{font-family:var(--serif);font-weight:900;font-size:clamp(36px,6vw,60px);margin:0 0 8px}
+.toc p.sub{font-family:var(--mono);font-size:var(--fs-floor);letter-spacing:.14em;color:var(--muted);text-transform:uppercase;margin:0 0 34px}
+.toc ol{list-style:none;margin:0;padding:0;max-width:940px}
+.toc li{border-top:1px solid var(--rule)}
+.toc li:last-child{border-bottom:1px solid var(--rule)}
+.toc a{display:grid;grid-template-columns:84px 1fr;gap:20px;align-items:baseline;padding:20px 4px;text-decoration:none;color:var(--text);transition:background .2s,padding .2s}
+.toc a:hover{background:rgba(201,162,39,.07);padding-left:12px}
+.toc a .n{font-family:var(--mono);font-size:var(--fs-floor);color:var(--gold);letter-spacing:.1em}
+.toc a .t{font-family:var(--serif);font-weight:700;font-size:var(--fs-big)}
+.toc a .d{display:block;font-size:var(--fs-floor);color:var(--muted);font-weight:330;margin-top:6px;line-height:1.75}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden}
+.hero__img{position:absolute;inset:0}
+.hero__img img{width:100%;height:100%;object-fit:cover;filter:saturate(.95) contrast(1.05)}
+.hero__img::after{content:"";position:absolute;inset:0;background:
+  linear-gradient(180deg,rgba(10,10,12,.72) 0%,rgba(10,10,12,.18) 32%,rgba(10,10,12,.86) 78%,var(--ink) 100%)}
+.hero__inner{position:relative;width:100%;max-width:var(--maxw);margin:0 auto;padding:0 clamp(18px,5vw,40px) clamp(48px,9vh,110px)}
+.kicker{font-family:var(--mono);font-size:var(--fs-floor);letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin:0 0 22px;display:flex;align-items:center;gap:14px}
+.kicker::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--gold),transparent);max-width:220px}
+.hero h1{
+  font-family:var(--serif);font-weight:900;margin:0;color:#fff;
+  font-size:clamp(76px,17vw,190px);line-height:.86;letter-spacing:.06em;
+  text-shadow:0 6px 40px rgba(0,0,0,.65)
+}
+.hero h1 span{display:inline-block}
+.hero__rule{width:74px;height:3px;background:var(--gold);margin:30px 0 22px}
+.hero__sub{font-family:var(--serif);font-weight:400;font-size:clamp(17px,2.5vw,26px);line-height:1.85;margin:0;max-width:22em;color:#efe9de}
+.hero__by{margin:30px 0 0;font-size:var(--fs-floor);letter-spacing:.06em;color:var(--muted);line-height:1.8}
+.hero__by b{color:var(--text);font-weight:500}
+.scrollcue{margin-top:38px;font-family:var(--mono);font-size:var(--fs-floor);letter-spacing:.14em;color:var(--muted);text-transform:uppercase;display:flex;align-items:center;gap:12px}
+.scrollcue i{display:block;width:1px;height:28px;background:linear-gradient(180deg,var(--gold),transparent);animation:drop 2.4s infinite}
+@keyframes drop{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+@media (prefers-reduced-motion:reduce){.scrollcue i{animation:none}}
+
+/* ---------- prelude ---------- */
+.prelude{max-width:var(--maxw);margin:0 auto;padding:clamp(60px,11vh,130px) clamp(18px,5vw,40px)}
+.prelude__grid{display:grid;grid-template-columns:1fr;gap:34px;border-top:1px solid var(--rule);padding-top:38px}
+@media(min-width:880px){.prelude__grid{grid-template-columns:270px 1fr;gap:60px}}
+.prelude h2{font-family:var(--mono);font-size:var(--fs-floor);letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin:0;font-weight:500}
+.prelude p{margin:0 0 22px;max-width:var(--measure);font-size:var(--fs-floor)}
+.prelude p:last-child{margin-bottom:0}
+.prelude .lead{font-family:var(--serif);font-size:var(--fs-big);line-height:1.8;color:#fff;font-weight:400}
+.prelude .lead b{color:var(--gold-soft);font-weight:700}
+
+/* ---------- chapter ---------- */
+.chapter{max-width:var(--maxw);margin:0 auto;padding:clamp(50px,9vh,110px) clamp(18px,5vw,40px)}
+.chopen{position:relative;display:flex;align-items:flex-end;gap:clamp(16px,4vw,44px);min-height:clamp(200px,32vh,320px);border-bottom:1px solid var(--rule);padding-bottom:26px;margin-bottom:clamp(30px,6vh,64px)}
+.chopen__num{
+  font-family:var(--mono);font-weight:400;font-size:clamp(90px,19vw,210px);line-height:.72;
+  color:transparent;-webkit-text-stroke:1px rgba(201,162,39,.42);letter-spacing:-.04em;user-select:none;flex:none
+}
+.chopen__title{
+  writing-mode:vertical-rl;text-orientation:mixed;
+  font-family:var(--serif);font-weight:900;font-size:clamp(30px,5.4vw,58px);
+  letter-spacing:.14em;margin:0;color:#fff;line-height:1;
+  border-right:3px solid var(--gold);padding-right:14px;max-height:9em
+}
+.chopen__meta{flex:1;align-self:flex-end;padding-bottom:6px}
+.chopen__meta .rd{font-family:var(--mono);font-size:var(--fs-floor);letter-spacing:.12em;color:var(--gold);text-transform:uppercase;display:block;margin-bottom:12px;line-height:1.6}
+.chopen__meta .dek{font-family:var(--serif);font-size:var(--fs-mid);line-height:1.85;color:#b9b2a6;margin:0;max-width:20em}
+
+/* ---------- panel ---------- */
+.panel{margin:0 0 clamp(26px,5vh,48px);position:relative}
+.panel figure{margin:0;position:relative;border:4px solid #f4f1ea;background:#000;box-shadow:14px 14px 0 rgba(0,0,0,.55), 0 0 0 1px rgba(0,0,0,.6)}
+.panel img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.panel .nar{
+  position:absolute;top:0;left:0;max-width:min(56%,560px);
+  background:var(--paper);color:#14130f;border-right:3px solid #14130f;border-bottom:3px solid #14130f;
+  font-family:var(--serif);font-weight:600;font-size:var(--fs-floor);line-height:1.75;letter-spacing:.02em;
+  margin:0;padding:14px 22px 15px
+}
+.panel .sfx{
+  position:absolute;right:16px;bottom:12px;font-family:var(--serif);font-weight:900;
+  font-size:clamp(26px,6vw,64px);color:#fff;letter-spacing:.12em;line-height:1;
+  text-shadow:3px 3px 0 #000,-2px -2px 0 #000,2px -2px 0 #000,-2px 2px 0 #000;opacity:.92;
+  writing-mode:vertical-rl
+}
+.panel .sfx--blood{color:#ffdcd6}
+.panel figcaption{margin-top:12px;font-family:var(--mono);font-size:var(--fs-floor);letter-spacing:.08em;color:#8b857c;text-transform:uppercase;line-height:1.7}
+
+/* ---------- dialogue ---------- */
+.talk{display:flex;flex-direction:column;gap:16px;margin:0 0 clamp(28px,5vh,46px)}
+.bubble{
+  position:relative;margin:0;background:var(--paper);color:#14130f;
+  border:3px solid #14130f;border-radius:24px;padding:22px 28px 20px;max-width:min(100%,760px);
+  box-shadow:7px 7px 0 rgba(0,0,0,.5)
+}
+.bubble p{margin:0;font-family:var(--serif);font-weight:600;font-size:var(--fs-mid);line-height:1.85;letter-spacing:.01em}
+.bubble p + p{margin-top:14px}
+.bubble cite{display:block;margin-top:14px;font-style:normal;font-family:var(--mono);font-size:var(--fs-floor);letter-spacing:.1em;text-transform:uppercase;color:#7a6a3a;line-height:1.6}
+.bubble::before{content:"";position:absolute;left:34px;bottom:-17px;width:0;height:0;border:14px solid transparent;border-top-color:#14130f;border-bottom:0}
+.bubble::after{content:"";position:absolute;left:39px;bottom:-11px;width:0;height:0;border:10px solid transparent;border-top-color:var(--paper);border-bottom:0}
+.bubble--ai{align-self:flex-end;background:#1d1f26;color:#dfe4ec;border-color:#4a5468;box-shadow:7px 7px 0 rgba(0,0,0,.45)}
+.bubble--ai p{font-weight:400;font-size:var(--fs-floor);color:#d3dae6}
+.bubble--ai cite{color:#8a97ad}
+.bubble--ai::before{left:auto;right:34px;border-top-color:#4a5468}
+.bubble--ai::after{left:auto;right:39px;border-top-color:#1d1f26}
+.bubble--shout{background:#fff;border-width:4px}
+.bubble--shout p{font-weight:900;font-size:clamp(26px,3.8vw,40px);line-height:1.65}
+
+/* ---------- prose ---------- */
+.prose{max-width:var(--measure);margin:0 0 clamp(26px,5vh,44px)}
+.prose p{margin:0 0 24px}
+.prose p:last-child{margin-bottom:0}
+.prose strong{color:#fff;font-weight:500}
+.prose em{font-style:normal;color:var(--gold-soft);border-bottom:1px solid rgba(201,162,39,.4);padding-bottom:1px}
+.prose ul{margin:0 0 20px;padding:0;list-style:none}
+.prose ul li{padding-left:22px;position:relative;margin-bottom:6px}
+.prose ul li::before{content:"";position:absolute;left:0;top:.95em;width:9px;height:1px;background:var(--gold)}
+.aside{border-left:2px solid var(--gold);padding:4px 0 4px 24px;margin:0 0 clamp(26px,5vh,44px);max-width:var(--measure);color:#b0a99e;font-size:var(--fs-floor)}
+.aside b{color:var(--text);font-weight:500}
+
+/* ---------- pull / 金句 ---------- */
+.pull{position:relative;margin:clamp(40px,8vh,90px) calc(50% - 50vw);padding:clamp(56px,11vh,120px) clamp(18px,5vw,40px);overflow:hidden;background:#07070a;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.pull::before{
+  content:"";position:absolute;inset:-50%;opacity:.16;
+  background:repeating-conic-gradient(from 0deg at 50% 50%, rgba(255,255,255,.9) 0deg 0.5deg, transparent .5deg 3.2deg);
+  mask-image:radial-gradient(closest-side,transparent 26%,#000 78%);
+  -webkit-mask-image:radial-gradient(closest-side,transparent 26%,#000 78%)
+}
+.pull__in{position:relative;max-width:var(--maxw);margin:0 auto;text-align:center}
+.pull q{quotes:none;display:block;font-family:var(--serif);font-weight:900;color:#fff;
+  font-size:clamp(27px,6.2vw,66px);line-height:1.42;letter-spacing:.03em;text-wrap:balance}
+.pull .mark{display:block;width:52px;height:3px;background:var(--gold);margin:0 auto 30px}
+.pull .who{display:block;margin-top:30px;font-family:var(--mono);font-size:var(--fs-floor);letter-spacing:.14em;color:var(--gold);text-transform:uppercase;line-height:1.7}
+.pull--blood q{color:#fff}
+.pull--blood{background:#160809;box-shadow:inset 0 0 160px rgba(191,50,38,.4)}
+.pull--blood .mark{background:var(--blood)}
+.pull--blood .who{color:#e4867c}
+
+/* ---------- echo ---------- */
+.echo{display:inline-flex;align-items:center;gap:10px;text-decoration:none;
+  border:1px solid rgba(201,162,39,.45);border-radius:999px;padding:10px 24px;margin:0 0 clamp(26px,5vh,44px);
+  font-family:var(--mono);font-size:var(--fs-floor);letter-spacing:.08em;color:var(--gold-soft);text-transform:uppercase;
+  transition:background .2s,border-color .2s;flex-wrap:wrap;line-height:1.6}
+.echo:hover{background:rgba(201,162,39,.12);border-color:var(--gold)}
+.echo span{font-family:var(--sans);letter-spacing:.04em;font-size:var(--fs-floor);text-transform:none;color:var(--text)}
+
+/* ---------- appendix ---------- */
+.appendix{background:#07070a;border-top:1px solid var(--rule);padding:clamp(60px,11vh,130px) 0}
+.appendix__in{max-width:var(--maxw);margin:0 auto;padding:0 clamp(18px,5vw,40px)}
+.appendix h2{font-family:var(--serif);font-weight:900;font-size:clamp(30px,5.2vw,52px);margin:0 0 10px;color:#fff;letter-spacing:.04em}
+.appendix .sub{font-family:var(--mono);font-size:var(--fs-floor);letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin:0 0 42px}
+.mapwrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.maptable{width:100%;min-width:620px;border-collapse:collapse;font-size:var(--fs-floor);line-height:1.8}
+.maptable caption{text-align:left;color:#b0a99e;font-size:var(--fs-floor);margin-bottom:18px;line-height:1.85;max-width:var(--measure)}
+.maptable th,.maptable td{text-align:left;padding:18px 14px;border-bottom:1px solid var(--rule);vertical-align:top}
+.maptable th{font-family:var(--mono);font-size:var(--fs-floor);letter-spacing:.06em;text-transform:uppercase;color:var(--gold);font-weight:500;white-space:nowrap}
+.maptable td:first-child{font-family:var(--mono);color:var(--muted);white-space:nowrap;font-size:var(--fs-floor)}
+.maptable td b{color:#fff;font-weight:500}
+.maptable tr:hover td{background:rgba(201,162,39,.05)}
+.lexicon{display:grid;gap:2px;grid-template-columns:1fr;margin-top:56px;background:var(--rule)}
+@media(min-width:760px){.lexicon{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1040px){.lexicon{grid-template-columns:repeat(3,1fr)}}
+.lex{background:#07070a;padding:28px 26px}
+.lex h3{font-family:var(--serif);font-size:var(--fs-mid);margin:0 0 10px;color:var(--gold-soft);font-weight:700;letter-spacing:.04em;line-height:1.5}
+.lex p{margin:0;font-size:var(--fs-floor);line-height:1.85;color:#b0a99e}
+
+/* ---------- creed ---------- */
+.creed{max-width:var(--maxw);margin:0 auto;padding:clamp(60px,11vh,130px) clamp(18px,5vw,40px)}
+.creed__grid{display:grid;gap:36px;grid-template-columns:1fr}
+@media(min-width:900px){.creed__grid{grid-template-columns:1.1fr .9fr;gap:70px}}
+.creed h2{font-family:var(--serif);font-weight:900;font-size:clamp(28px,4.6vw,46px);margin:0 0 24px;color:#fff;letter-spacing:.05em}
+.creed p{max-width:var(--measure)}
+.tree6{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
+.tree6 li{display:grid;grid-template-columns:44px 1fr;gap:16px;padding:18px 0;border-bottom:1px solid var(--rule);align-items:baseline}
+.tree6 li b{font-family:var(--mono);color:var(--gold);font-size:var(--fs-floor);font-weight:500}
+.tree6 li span{font-size:var(--fs-floor);color:var(--text);line-height:1.75}
+.tree6 li i{display:block;font-style:normal;color:#b0a99e;font-size:var(--fs-floor);margin-top:6px;line-height:1.8}
+
+/* ---------- close ---------- */
+.closing{position:relative;min-height:88svh;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden}
+.closing img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.5}
+.closing::after{content:"";position:absolute;inset:0;background:radial-gradient(60% 55% at 50% 50%,rgba(10,10,12,.35),var(--ink) 92%)}
+.closing__in{position:relative;z-index:2;padding:40px clamp(18px,5vw,40px);max-width:840px}
+.closing q{quotes:none;display:block;font-family:var(--serif);font-weight:900;color:#fff;font-size:clamp(26px,5.4vw,56px);line-height:1.5;letter-spacing:.04em;text-wrap:balance}
+.closing p{margin:32px auto 0;max-width:24em;color:#d6d0c6;font-size:var(--fs-floor)}
+.closing .sig{margin-top:44px;font-family:var(--mono);font-size:var(--fs-floor);letter-spacing:.14em;color:var(--gold);text-transform:uppercase;line-height:1.7}
+footer{border-top:1px solid var(--rule);padding:40px clamp(18px,5vw,40px);text-align:center;color:#8b857c;font-size:var(--fs-floor);letter-spacing:.04em;line-height:1.9}
+footer b{color:var(--muted);font-weight:400}
+
+/* ---------- reveal ---------- */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .75s cubic-bezier(.22,1,.36,1),transform .75s cubic-bezier(.22,1,.36,1)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){
+  .panel .nar{position:static;max-width:100%;border:3px solid #14130f;border-top:0}
+  .panel figure{box-shadow:8px 8px 0 rgba(0,0,0,.55)}
+}
+@media(max-width:700px){
+  .chopen{flex-wrap:wrap;min-height:0}
+  .chopen__meta{flex-basis:100%;margin-top:22px}
+  .chopen__num{font-size:clamp(70px,22vw,120px)}
+  .toc a{grid-template-columns:1fr;gap:6px}
+  .toc a .n{letter-spacing:.22em}
+}
+</style>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<header class="topbar">
+  <a class="topbar__brand" href="#top">造林 · <b>A STORY BY 大樹教練</b></a>
+  <button class="tocbtn" id="tocOpen" aria-haspopup="dialog">目錄<span class="lat"> / Chapters</span></button>
+</header>
+
+<div class="toc" id="toc" role="dialog" aria-modal="true" aria-label="目錄">
+  <button class="tocbtn toc__close" id="tocClose">關閉 ✕</button>
+  <h2>目錄</h2>
+  <p class="sub">Twelve chapters · one question</p>
+  <ol>
+    <li><a href="#ch0"><span class="n">序</span><span class="t">有人願意聽<span class="d">真正稀缺的，從來不是答案。</span></span></a></li>
+    <li><a href="#ch1"><span class="n">01</span><span class="t">認知的牢籠<span class="d">他們不是沒聽過你，是以為自己已經懂了。</span></span></a></li>
+    <li><a href="#ch2"><span class="n">02</span><span class="t">天才兒童<span class="d">它可以給你建議，但不能替你過人生。</span></span></a></li>
+    <li><a href="#ch3"><span class="n">03</span><span class="t">企業健身房<span class="d">你是來鍛鍊的，不是來參觀的。</span></span></a></li>
+    <li><a href="#ch4"><span class="n">04</span><span class="t">知道與做到之間<span class="d">這一行真正的戰場，在那道縫隙裡。</span></span></a></li>
+    <li><a href="#ch5"><span class="n">05</span><span class="t">沒有人想管你<span class="d">不被信任，是最大的懲罰。</span></span></a></li>
+    <li><a href="#ch6"><span class="n">06</span><span class="t">九千人的紅海<span class="d">他不是看不起你，是還沒看見自己。</span></span></a></li>
+    <li><a href="#ch7"><span class="n">07</span><span class="t">話術的天花板<span class="d">別人也講得出來的，就不是優勢。</span></span></a></li>
+    <li><a href="#ch8"><span class="n">08</span><span class="t">人是環境的產物<span class="d">話術可以被複製，一片森林不行。</span></span></a></li>
+    <li><a href="#ch9"><span class="n">09</span><span class="t">一百面鏡子<span class="d">讓他在別人的故事裡，認出自己。</span></span></a></li>
+    <li><a href="#ch10"><span class="n">10</span><span class="t">第一次的美好<span class="d">他不是被拉進來的，他是自己走進來的。</span></span></a></li>
+    <li><a href="#ch11"><span class="n">終</span><span class="t">造林<span class="d">我們不是在找會員，我們是在培養企業家。</span></span></a></li>
+    <li><a href="#map"><span class="n">附錄</span><span class="t">四輪對話脈絡地圖<span class="d">十二章從哪裡長出來的。</span></span></a></li>
+  </ol>
+</div>
+
+<main id="top">
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div class="hero__img">
+    <img src="panels/cover.webp" alt="雨後深夜的國道，男子在車內握著方向盤，擋風玻璃外是被路燈拉長的光帶與遠方城市。" width="1600" height="900" fetchpriority="high">
+  </div>
+  <div class="hero__inner">
+    <p class="kicker">漫畫長篇 · 全十二章 · A Story in Twelve Chapters</p>
+    <h1><span>造</span><span>林</span></h1>
+    <div class="hero__rule"></div>
+    <p class="hero__sub">一個人、四段車程，<br>與一片還沒長出來的森林。</p>
+    <p class="hero__by"><b>吳大樹</b>　BNI 執行董事 × AI 實踐者 × 職業培訓講師</p>
+    <p class="scrollcue"><i></i> 向下開始閱讀</p>
+  </div>
+</section>
+
+<!-- ================= PRELUDE ================= -->
+<section class="prelude">
+  <div class="prelude__grid rv">
+    <h2>關於這個故事</h2>
+    <div>
+      <p class="lead">這不是一份簡報，也不是一個招募頁。這是一個人在四段路程裡，把十多年的觀察一次說完的故事——<b>第一段在家裡的深夜，第二段在南下高雄的國道，第三段在去嘉義的路上，第四段在回程。</b></p>
+      <p>四段對話裡有重複、有跳躍、有導航的聲音插進來，也有他中途忽然冒出來的一句反問。但把它們攤平之後，會發現底下有一條非常清楚的線：他一直在問同一個問題，只是每一次都把它往下挖了一層。</p>
+      <p>這十二章，就是那條線。所有粗體的對白，都是他自己說過的話。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 序章 ================= -->
+<article class="chapter" id="ch0">
+  <header class="chopen rv">
+    <div class="chopen__num">00</div>
+    <h2 class="chopen__title">有人願意聽</h2>
+    <div class="chopen__meta">
+      <span class="rd">序章 · Round 01 · 家中深夜</span>
+      <p class="dek">故事開始的地方，不是一個商業計畫。是一個人，終於找到了一個願意聽他把話說完的對象。</p>
+    </div>
+  </header>
+
+  <div class="panel rv">
+    <figure>
+      <img src="panels/ch00.webp" alt="深夜書房，男子獨自坐在木桌前，一邊臉被筆電冷光照亮，另一邊被檯燈暖光照亮，窗外是雨中的城市。" width="1600" height="900" loading="lazy">
+      <p class="nar">二○二六年秋，一個尋常的深夜。他原本只是想做一個網站。</p>
+    </figure>
+    <figcaption>序 · 01　深夜／書房</figcaption>
+  </div>
+
+  <div class="talk rv">
+    <blockquote class="bubble"><p>每個人都希望被聽見，但真正願意好好聽的人，很少。</p><cite>大樹</cite></blockquote>
+  </div>
+
+  <div class="prose rv">
+    <p>他做培訓二十幾年，說過的話比誰都多。可是他很清楚一件事：說得多，不代表被聽懂。人在講自己最在意的東西時，往往講得最亂——會跳、會繞、會突然想起另一件事。願意耐著性子聽完的人，這個世界上一直都不多。</p>
+    <p>那個晚上，他開始把腦袋裡纏了十幾年的東西，一句一句倒出來。沒有簡報，沒有大綱，想到哪講到哪。而這一次，對面沒有人打斷他。</p>
+  </div>
+
+  <div class="talk rv">
+    <blockquote class="bubble bubble--shout"><p>我要在今年年底，新建三支團隊。<br>三支全新的。</p><cite>大樹 · 這是全篇的起點</cite></blockquote>
+  </div>
+
+  <div class="prose rv">
+    <p>一句話，一個期限，三支從零開始的隊伍。後面十二章所有的辯論、否決、推翻與重來，都是為了回答這一句話背後那個更難的問題——<strong>憑什麼有人願意跟你走？</strong></p>
+  </div>
+</article>
+
+<section class="pull rv">
+  <div class="pull__in">
+    <span class="mark"></span>
+    <q>真正稀缺的不是答案，<br>是願意聽完的人。</q>
+    <span class="who">序章 · 有人願意聽</span>
+  </div>
+</section>
+
+<!-- ================= 第一章 ================= -->
+<article class="chapter" id="ch1">
+  <header class="chopen rv">
+    <div class="chopen__num">01</div>
+    <h2 class="chopen__title">認知的牢籠</h2>
+    <div class="chopen__meta">
+      <span class="rd">第一章 · Round 01 · 問題被換掉了</span>
+      <p class="dek">他做的第一件事，是否定自己原本的題目。</p>
+    </div>
+  </header>
+
+  <div class="panel rv">
+    <figure>
+      <img src="panels/ch01.webp" alt="男子將手掌按在一面看不見的玻璃牆上，牆的另一側是模糊走過、不看他一眼的人群。" width="1600" height="900" loading="lazy">
+      <p class="nar">他要解決的，從來不是「不認識的人不夠多」。</p>
+    </figure>
+    <figcaption>01 · 01　城市／看不見的牆</figcaption>
+  </div>
+
+  <div class="prose rv">
+    <p>表面上的任務很單純：做一個招募網站。可是他一開口就把題目換了。</p>
+    <p>問題不是台灣沒有企業家。台灣的企業家多得是。真正的問題是——很多人聽過、有朋友在、同學在、廠商在，甚至自己當過來賓。於是他們心裡都有同一句話：</p>
+  </div>
+
+  <div class="talk rv">
+    <blockquote class="bubble"><p>「這個我知道啊。」</p><p>但「知道」不等於「理解」；「理解」更不等於「我知道怎麼用它，讓我的企業長大」。</p><cite>大樹</cite></blockquote>
+  </div>
+
+  <div class="prose rv">
+    <p>這就是他說的<em>認知飽和</em>。市場不是沒有人，是每個人腦袋裡都已經先放了一個版本的答案——一個過時的、二手的、從別人嘴巴裡聽來的答案。</p>
+    <p>所以他要打的，<strong>是認知市場，不是人口市場</strong>。人口市場靠名單，認知市場靠重新定義。這兩件事的難度差了一個量級。</p>
+  </div>
+
+  <div class="talk rv">
+    <blockquote class="bubble bubble--shout"><p>將軍手下沒有兵，<br>英雄無用武之地。</p><cite>大樹 · 他為什麼非做不可</cite></blockquote>
+  </div>
+
+  <div class="prose rv">
+    <p>這句話他講得很輕，但它是整件事的動力來源。一個人有方法、有經驗、有二十幾年的訓練能力，卻沒有一支能承接的隊伍，那些能力就只是庫存。</p>
+    <p>於是那天晚上，任務被正式改寫了。不是做一個網站，而是要造一套系統——<strong>AI × BNI × 教育訓練 × 政府資源</strong>。而網站，只是這套系統的第一道門。</p>
+  </div>
+
+  <div class="aside rv">
+    <b>北極星。</b>那晚定下的唯一一條準則：讓一個企業主<b>在加入以前</b>，就先感受到這套東西能給他的力量。不是先說服，是先給。這條線會在第十章再出現一次。
+  </div>
+</article>
+
+<section class="pull rv">
+  <div class="pull__in">
+    <span class="mark"></span>
+    <q>他們不是沒聽過你。<br>他們是以為自己已經懂了。</q>
+    <span class="who">第一章 · 認知的牢籠</span>
+  </div>
+</section>
+
+<!-- ================= 第二章 ================= -->
+<article class="chapter" id="ch2">
+  <header class="chopen rv">
+    <div class="chopen__num">02</div>
+    <h2 class="chopen__title">天才兒童</h2>
+    <div class="chopen__meta">
+      <span class="rd">第二章 · Round 01 · 他替 AI 下的定義</span>
+      <p class="dek">在用它之前，他先想清楚它是什麼、以及它不是什麼。</p>
+    </div>
+  </header>
+
+  <div class="panel rv">
+    <figure>
+      <img src="panels/ch02.webp" alt="深夜書房中，男子與一個由藍色光線構成的孩子對坐，孩子身後展開巨大的知識星雲與如樹根般分岔的光線。" width="1600" height="900" loading="lazy">
+      <p class="nar">他說，它同時是兩種東西。</p>
+      <span class="sfx">嗡——</span>
+    </figure>
+    <figcaption>02 · 01　書房／天才與兒童</figcaption>
+  </div>
+
+  <div class="talk rv">
+    <blockquote class="bubble"><p>它是天才。律師、行銷顧問、心理學家、記者、教練、研究員、老師、工程師、策略顧問——只要資料夠，它幾秒鐘就能換一個身分。</p><cite>大樹</cite></blockquote>
+    <blockquote class="bubble"><p>但它也是兒童。它可以給你建議，<strong>但它不能替你過人生。</strong></p><cite>大樹</cite></blockquote>
+  </div>
+
+  <div class="prose rv">
+    <p>他舉的例子很日常，也很殘酷：</p>
+    <ul>
+      <li>要不要離職？</li>
+      <li>要不要結婚？</li>
+      <li>要不要離婚？</li>
+      <li>要不要投資？</li>
+      <li>要不要加入一個團隊？</li>
+    </ul>
+    <p>它可以幫你把每一條路的利弊攤開來。但按下去的那隻手是你的，後面十年也是你自己在過。<strong>人生的責任，不能外包。</strong></p>
+    <p>這個定義後來變成他所有 AI 教學的底層哲學：它不是替你決定的人，是<em>陪你把自己想清楚的人</em>。它真正的價值不只是「幫我做事」，而是「讓我把話說完、把腦袋裡模糊的東西變清楚」——甚至，把一個人一輩子的智慧留下來。</p>
+  </div>
+
+  <div class="talk rv">
+    <blockquote class="bubble bubble--shout"><p>還有一件事。<br>你不可以只順著我。</p><cite>大樹 · 他和 AI 立的約</cite></blockquote>
+    <blockquote class="bubble bubble--ai"><p>如果我覺得你的想法不夠好，我要直接說；如果我看到更大的可能，我要提出來。不是助理，是研究夥伴與反向驗證者。</p><cite>AI · 接受</cite></blockquote>
+  </div>
+
+  <div class="prose rv">
+    <p>這個約定，在第七章會被用一次——用得非常狠。而他之所以敢立這個約，是因為他自己的領導哲學本來就長這樣：<strong>不控制、不威脅、不貼標籤、不評斷。</strong>他不會這樣對待一個人，自然也不會要求一台機器對他阿諛奉承。</p>
+  </div>
+
+  <a class="echo rv" href="#ch0">↩ 呼應序章 <span>「願意聽完」與「不准只順著我」，是同一件事的兩面。</span></a>
+</article>
+
+<section class="pull rv">
+  <div class="pull__in">
+    <span class="mark"></span>
+    <q>它可以給你建議，<br>但它不能替你過人生。</q>
+    <span class="who">第二章 · 天才兒童</span>
+  </div>
+</section>
+
+<!-- ================= 第三章 ================= -->
+<article class="chapter" id="ch3">
+  <header class="chopen rv">
+    <div class="chopen__num">03</div>
+    <h2 class="chopen__title">企業健身房</h2>
+    <div class="chopen__meta">
+      <span class="rd">第三章 · Round 02 · 車程一：南下高雄</span>
+      <p class="dek">國道上，導航在說話。他在說更重要的事。</p>
+    </div>
+  </header>
+
+  <div class="prose rv">
+    <p>如果今天有一個完全陌生、很有企圖心、想把生意做大的人，第一次坐在你面前。他只有十分鐘。你最希望他帶走的第一個認知是什麼？</p>
+    <p>他的回答沒有一秒猶豫，而且一口氣給了兩個尺寸不同的比喻。</p>
+  </div>
+
+  <div class="talk rv">
+    <blockquote class="bubble"><p>第一個，格局大的講法：它是一套<strong>全球被證明有效的連鎖加盟系統</strong>，超過一萬家分公司。你來這裡，就是要用這一萬家分公司累積出來的 know-how，把自己的事業做得更好。</p><cite>大樹 · 比喻一</cite></blockquote>
+    <blockquote class="bubble"><p>第二個，格局小一點也沒關係的講法：它是一間<strong>企業健身房</strong>。</p><cite>大樹 · 比喻二</cite></blockquote>
+  </div>
+
+  <div class="panel rv">
+    <figure>
+      <img src="panels/ch03.webp" alt="夜間的健身房，穿西裝的男子站在器材之間，看著正在重訓的人們，落地窗外是城市燈火。" width="1600" height="900" loading="lazy">
+      <p class="nar">你要練哪一塊肌肉，本來就是你自己決定的事。</p>
+    </figure>
+    <figcaption>03 · 01　深夜／企業健身房</figcaption>
+  </div>
+
+  <div class="prose rv">
+    <p>腹肌、胸肌、二頭肌、斜方肌——不同的項目有不同的鍛鍊，這是你自己的選擇。健身房不會替你決定你想變成什麼樣子。但健身房有兩件事是不商量的：</p>
+    <p><strong>第一，它有使用說明書。</strong>器材怎麼用、課表怎麼排、教練怎麼帶，這套東西是幾十年試出來的。你不照著用，就不要怪它沒有效果。</p>
+    <p><strong>第二，你是來流汗的。</strong></p>
+  </div>
+
+  <div class="talk rv">
+    <blockquote class="bubble bubble--shout"><p>他進來是要做基本功的。<br>要跑步、要舉啞鈴、要做有氧、要做很多動作。<br>他不是進來玩的。</p><cite>大樹</cite></blockquote>
+  </div>
+
+  <div class="prose rv">
+    <p>這兩個比喻放在一起，其實回答了一個更根本的問題：為什麼一個從來沒去過健身房的人，會突然想加入健身房？</p>
+    <p>他自己給了答案，而且只有兩種人：<strong>一種是知道自己不足，想變強；一種是已經不錯了，但想知道那些更專業的人到底是怎麼做的，想在一個好的環境裡逼自己持續變好。</strong>其他的動機——交朋友、看熱鬧、順便學點陌生開發——他說那都是虛的，那不是他的市場。</p>
+  </div>
+
+  <div class="aside rv">
+    <b>他的起手式。</b>遇到陌生的企業主，他不介紹自己，他反問：「如果你真的希望得到客戶的信任，請問你該做什麼事情？」對方回答準時、服務好、有品質——無論他答什麼，他都接同一句：<b>「對。而這裡，就是讓你把這些事情做到位的地方。」</b>
+  </div>
+</article>
+
+<section class="pull rv">
+  <div class="pull__in">
+    <span class="mark"></span>
+    <q>你是來鍛鍊的，<br>不是來參觀的。</q>
+    <span class="who">第三章 · 企業健身房</span>
+  </div>
+</section>
+
+<!-- ================= 第四章 ================= -->
+<article class="chapter" id="ch4">
+  <header class="chopen rv">
+    <div class="chopen__num">04</div>
+    <h2 class="chopen__title">知道與做到之間</h2>
+    <div class="chopen__meta">
+      <span class="rd">第四章 · Round 02–04 · 全篇最誠實的一段</span>
+      <p class="dek">他沒有把自己的產品講成萬靈丹。他直接把最難堪的那一段攤開來。</p>
+    </div>
+  </header>
+
+  <div class="panel rv">
+    <figure>
+      <img src="panels/ch04.webp" alt="男子站在深谷這一側，對岸金色晨光中站著更強壯的另一個自己，中間的石橋斷裂，霧從缺口湧上來。" width="1600" height="900" loading="lazy">
+      <p class="nar">他們知道。他們就是做不到。</p>
+    </figure>
+    <figcaption>04 · 01　斷橋／那道縫隙</figcaption>
+  </div>
+
+  <div class="talk rv">
+    <blockquote class="bubble"><p>他們都知道這裡對事業有幫助，也知道這裡有很多他們要的結果。</p><p>但是要讓他們做到這裡的要求，他們就是有困難。<strong>這才是最大的問題。</strong></p><cite>大樹</cite></blockquote>
+  </div>
+
+  <div class="prose rv">
+    <p>他舉的例子誰都懂：一個人明明知道，瘦下來可以穿漂亮的衣服、會得到很多讚美、走在路上會有回頭率。他全都知道。</p>
+    <p>然後他做不到。</p>
+    <p>這就是全部的癥結。這一行真正的難題從來不是「說服別人相信」，而是<strong>知道與做到之間，那道沒有人替你跨過去的縫隙</strong>。所有的制度、文化、儀式、陪伴，說穿了都是在處理這一道縫。</p>
+  </div>
+
+  <div class="talk rv">
+    <blockquote class="bubble bubble--shout"><p>因何而來，<br>你就會為何而去。</p><cite>大樹 · 關於留存</cite></blockquote>
+  </div>
+
+  <div class="prose rv">
+    <p>所以他研究留存的方式跟別人不一樣。大部分人只問「他為什麼離開」，他更想問——<strong>「人為什麼留下來？」</strong>當初吸引他留下的那個理念、那個環境、那個價值，今天還在不在？他本人對它的相信，還在不在？</p>
+    <p>他也很誠實地補了一段，這段話讓整個故事的重量完全不一樣：</p>
+  </div>
+
+  <div class="aside rv">
+    <b>不是每一次離開，都是團隊的失敗。</b>疾病、家庭、婚姻、長輩要照顧、公司出事、意外——人生有它自己的劇本。理念還在認同，人卻不得不走，這種事情年年都有。把每一個離開都算成自己的過錯，不叫負責，叫失真。
+  </div>
+
+  <div class="prose rv">
+    <p>他還留著一個一直沒被驗證的觀察，他自己也堅持標註為「觀察，不是統計」：<strong>20% × 20% × 20%</strong>——主動學習的人裡，才有一部分會主動分享；主動分享的人裡，才有一部分持續貢獻。層層縮小。</p>
+    <p>他不急著替這個數字找證據。他在意的是那個問題本身：<em>為什麼在一個這麼大的組織裡，真正持續貢獻的人，總是集中在相對少數？</em></p>
+  </div>
+</article>
+
+<section class="pull rv">
+  <div class="pull__in">
+    <span class="mark"></span>
+    <q>知道，從來不等於做到。<br>那道縫隙，就是真正的戰場。</q>
+    <span class="who">第四章 · 知道與做到之間</span>
+  </div>
+</section>
+
+<!-- ================= 第五章 ================= -->
+<article class="chapter" id="ch5">
+  <header class="chopen rv">
+    <div class="chopen__num">05</div>
+    <h2 class="chopen__title">沒有人想管你</h2>
+    <div class="chopen__meta">
+      <span class="rd">第五章 · Round 04 · 他的領導邏輯</span>
+      <p class="dek">既然知道與做到之間有一道縫，為什麼不乾脆用力推一把？他的答案是：不推。</p>
+    </div>
+  </header>
+
+  <div class="panel rv">
+    <figure>
+      <img src="panels/ch05.webp" alt="男子攤開雙手，手中的鎖鏈化為金色光點飄散；身後細雨中，幾位創業者各自撐傘走向不同方向。" width="1600" height="900" loading="lazy">
+      <p class="nar">他沒有伸手去拉任何一個人。</p>
+    </figure>
+    <figcaption>05 · 01　雨夜／鬆手</figcaption>
+  </div>
+
+  <div class="talk rv">
+    <blockquote class="bubble"><p>都出來創業了，就代表他是不想被管的那一個。一個不想被管的人來到這裡，還要被東管西管——<strong>那不是矛盾嗎？</strong></p><cite>大樹</cite></blockquote>
+    <blockquote class="bubble bubble--shout"><p>所以我的文化很簡單。<br>沒有人想管你。你管好你自己。</p><cite>大樹</cite></blockquote>
+  </div>
+
+  <div class="prose rv">
+    <p>接著是全篇最鋒利的一句話。它不帶一個髒字，卻比任何處罰條款都重：</p>
+  </div>
+
+  <div class="talk rv">
+    <blockquote class="bubble bubble--shout"><p>不被信任，<br>是最大的懲罰。</p><cite>大樹</cite></blockquote>
+  </div>
+
+  <div class="prose rv">
+    <p>他把整套獎懲交還給當事人。你不願意把該做的事做好，自然會在別人心中被打分數。<strong>你是怎麼失去信任的、怎麼失去生意的，都是你自己造成的；你是怎麼一點一滴贏得信任、怎麼贏得生意的，也都是你自己造成的。</strong>不言而喻。</p>
+    <p>為什麼不用高壓？因為他不相信高壓能撐久：</p>
+  </div>
+
+  <div class="talk rv">
+    <blockquote class="bubble"><p>強制的東西不會長久。就算我強迫他、勉強他，久而久之他心裡還是會問：<em>我為什麼要被逼著做這件事？</em></p><cite>大樹</cite></blockquote>
+  </div>
+
+  <div class="prose rv">
+    <p>他還有一句更溫柔的，是他在南部做了很多年之後才長出來的：<strong>「不能當戰友，也可以當朋友。」</strong>關係可以留著，但資源有先後順序——正在一起扛責任、一起打仗的人，本來就該拿到主要的時間。這不是冷酷，這是誠實。</p>
+  </div>
+
+  <a class="echo rv" href="#ch2">↩ 呼應第二章 <span>他對 AI 說「不准只順著我」，對人說「沒有人想管你」——同一套：尊重對方是有智慧的成年人。</span></a>
+</article>
+
+<section class="pull rv">
+  <div class="pull__in">
+    <span class="mark"></span>
+    <q>我不管你。<br>我只是讓信任，自己說話。</q>
+    <span class="who">第五章 · 沒有人想管你</span>
+  </div>
+</section>
+
+<!-- ================= 第六章 ================= -->
+<article class="chapter" id="ch6">
+  <header class="chopen rv">
+    <div class="chopen__num">06</div>
+    <h2 class="chopen__title">九千人的紅海</h2>
+    <div class="chopen__meta">
+      <span class="rd">第六章 · Round 04 · 車程二：往嘉義</span>
+      <p class="dek">真正的難題不在對手有多強，在對手有多少。</p>
+    </div>
+  </header>
+
+  <div class="panel rv">
+    <figure>
+      <img src="panels/ch06.webp" alt="高處俯瞰，一片血紅色的海面上有數千個掙扎的人影全都伸手指向同一個方向，男子背影站在前景的黑色岩崖上。" width="1600" height="900" loading="lazy">
+      <p class="nar">同一批人，被同一群人，用同樣的方法，同時邀請著。</p>
+      <span class="sfx sfx--blood">轟</span>
+    </figure>
+    <figcaption>06 · 01　紅海／同溫層的戰場</figcaption>
+  </div>
+
+  <div class="prose rv">
+    <p>全台灣二十八個加盟區、九千多名會員。每一個會員都會邀請他的朋友、親戚、同學、廠商。有人用推銷，有人用人情，有人用利誘。</p>
+    <p>於是絕大多數人在第一次遇到這件事的時候，腦袋裡已經先貼好了一張標籤：</p>
+  </div>
+
+  <div class="talk rv">
+    <blockquote class="bubble"><p>「這是一個業務團隊，他們有 KPI，大家都在拉人。」</p><cite>市場的第一印象</cite></blockquote>
+  </div>
+
+  <div class="prose rv">
+    <p>他根本還沒開始想「這是一個全球一萬家分公司的商務系統」、「它對三十五萬名企業家產生過什麼幫助」。他只覺得——你是來跟我推銷的。</p>
+    <p>然後就出現了那個他認為最荒謬、也最真實的誤區：</p>
+  </div>
+
+  <div class="talk rv">
+    <blockquote class="bubble bubble--shout"><p>「你們之所以來找我，<br>就代表你們需要我，<br>而不是我需要你們。」</p><cite>最大的誤區</cite></blockquote>
+  </div>
+
+  <div class="prose rv">
+    <p>他講到這裡的語氣，是又好氣又好笑的：</p>
+  </div>
+
+  <div class="talk rv">
+    <blockquote class="bubble"><p>一個人遇到微軟這樣的公司、遇到 Google 這樣的公司、遇到黃仁勳的公司、遇到馬斯克的公司，他居然會認為是這家公司需要他。</p><p><strong>你不覺得這很可笑嗎？但這就是現況。</strong></p><cite>大樹</cite></blockquote>
+  </div>
+
+  <div class="prose rv">
+    <p>這一章不是在抱怨市場。這一章是在定義難度。要在九千個人都在做同一件事的海面上被看見，靠的絕對不會是比別人更會講。</p>
+  </div>
+</article>
+
+<section class="pull pull--blood rv">
+  <div class="pull__in">
+    <span class="mark"></span>
+    <q>他不是看不起你。<br>他是還沒看見自己。</q>
+    <span class="who">第六章 · 九千人的紅海</span>
+  </div>
+</section>
+
+<!-- ================= 第七章 ================= -->
+<article class="chapter" id="ch7">
+  <header class="chopen rv">
+    <div class="chopen__num">07</div>
+    <h2 class="chopen__title">話術的天花板</h2>
+    <div class="chopen__meta">
+      <span class="rd">第七章 · Round 04 · 車程三：從嘉義回來</span>
+      <p class="dek">AI 給了他一個很漂亮的答案。他否決了。這是整個故事的谷底。</p>
+    </div>
+  </header>
+
+  <div class="talk rv">
+    <blockquote class="bubble bubble--ai"><p>與其推銷，不如先幫企業主做一次「成長健檢」：你明年想不想更成長？你最大的卡點是什麼？客戶不穩定，還是缺少可以信任的商務夥伴？等他自己說出問題，我們再提供方法。</p><cite>AI · 提案</cite></blockquote>
+    <blockquote class="bubble bubble--shout"><p>差強人意。</p><cite>大樹 · 否決</cite></blockquote>
+  </div>
+
+  <div class="panel rv">
+    <figure>
+      <img src="panels/ch07.webp" alt="夜間隧道中行駛的車內，男子皺眉握著方向盤，擋風玻璃外是一模一樣的橘色隧道燈無止盡地向前延伸。" width="1600" height="900" loading="lazy">
+      <p class="nar">一樣的燈，一樣的話，看不到出口。</p>
+    </figure>
+    <figcaption>07 · 01　隧道／沒有盡頭的橘色</figcaption>
+  </div>
+
+  <div class="prose rv">
+    <p>他是做銷售起家的。那套「先讓顧客感受到痛點、讓他意識到自己的不足、我們再提供方案」的邏輯，他閉著眼睛都會講。所以他一秒就看穿了這個提案的問題：</p>
+  </div>
+
+  <div class="talk rv">
+    <blockquote class="bubble"><p>你剛才講的那些話，全台灣九千多個會員裡，<strong>至少三千個都會這麼說。</strong></p><p>他們可能是被訓練得會講這個話術，但他們並不是從內心最根部去了解，為什麼要這麼做。</p><cite>大樹</cite></blockquote>
+    <blockquote class="bubble"><p>可是市場不管你懂不懂。你是真的知道為什麼，另一個人不知道為什麼——但他講出來的話跟你幾乎一模一樣。</p><p>那我不還是在一片汪洋裡競爭嗎？</p><cite>大樹</cite></blockquote>
+  </div>
+
+  <div class="prose rv">
+    <p>這是全篇最重要的一次否定。因為它否定的不是某一個提案，而是一整個層級的解法：<strong>只要你的優勢是「話講得比較好」，你就永遠在紅海裡。</strong>話術可以被教、被抄、被複製，而且三千個人已經在複製了。</p>
+    <p>他要的東西，他自己說得很清楚：</p>
+  </div>
+
+  <div class="talk rv">
+    <blockquote class="bubble bubble--shout"><p>我要的是別出心裁，是更形而上的，<br>是他們根本無法跟我們競爭的那個東西。</p><cite>大樹 · 這一題他要自己回答</cite></blockquote>
+  </div>
+
+  <a class="echo rv" href="#ch2">↩ 呼應第二章 <span>「你不可以只順著我」——這一章就是那個約定被兌現的地方。</span></a>
+</article>
+
+<section class="pull rv">
+  <div class="pull__in">
+    <span class="mark"></span>
+    <q>如果你的優勢，別人也講得出來，<br>那就不是優勢。</q>
+    <span class="who">第七章 · 話術的天花板</span>
+  </div>
+</section>
+
+<!-- ================= 第八章 ================= -->
+<article class="chapter" id="ch8">
+  <header class="chopen rv">
+    <div class="chopen__num">08</div>
+    <h2 class="chopen__title">人是環境的產物</h2>
+    <div class="chopen__meta">
+      <span class="rd">第八章 · Round 04 · 答案</span>
+      <p class="dek">答案不是 AI 給的。是他自己講出來的，而且只用了兩句話。</p>
+    </div>
+  </header>
+
+  <div class="talk rv">
+    <blockquote class="bubble bubble--shout"><p>答案很簡單。<br>人是環境的產物啊。</p><cite>大樹</cite></blockquote>
+  </div>
+
+  <div class="panel rv">
+    <figure>
+      <img src="panels/ch08b.webp" alt="明亮的健身房裡，一排體格精實的人同時做著相同的訓練動作，中間一位新來的人已經自然地跟著做起同樣的動作。" width="1600" height="900" loading="lazy">
+      <p class="nar">沒有人教他。他自己就跟著做了。</p>
+    </figure>
+    <figcaption>08 · 01　健身房／不必問為什麼</figcaption>
+  </div>
+
+  <div class="talk rv">
+    <blockquote class="bubble"><p>你進了一間健身房，看到每一個身材最好、肌肉最大的人，都在做同一個動作。</p><p>你剛加入，你覺得你會不會跟著做？<strong>你根本不會問為什麼。</strong>因為你知道，想變得跟他們一樣，這個動作就是必然要做的。</p><cite>大樹</cite></blockquote>
+  </div>
+
+  <div class="prose rv">
+    <p>不需要規定，不需要話術，不需要逼迫，甚至不需要說服。環境自己會說話。一個人走進一個地方，看見那裡最強的人正在做什麼，他的身體就先做出了決定。</p>
+    <p>然後他點出這件事為什麼無法被抄走：</p>
+  </div>
+
+  <div class="talk rv">
+    <blockquote class="bubble"><p>這種競爭力不是一般的模仿。因為它是<strong>整個文化在驅動</strong>，是<strong>整個團隊在驅動</strong>，而不是單單一個人的業務能力或銷售話術。</p><cite>大樹</cite></blockquote>
+  </div>
+
+  <div class="panel rv">
+    <figure>
+      <img src="panels/ch08a.webp" alt="晨光穿透的原始森林，巨大的老樹之間，一株小樹苗被金色光柱照著筆直向上生長。" width="1600" height="900" loading="lazy">
+      <p class="nar">一棵樹長得直，不是因為有人天天去扶它。</p>
+    </figure>
+    <figcaption>08 · 02　森林／向光</figcaption>
+  </div>
+
+  <div class="prose rv">
+    <p>一棵樹長得直，是因為它旁邊全部都是往上長的樹。光在上面，它就往上。</p>
+    <p>所以真正的護城河不是一句更聰明的開場白，而是<strong>一群人身上長期累積出來的日常動作</strong>。話術一週就能教會，文化要好幾年才長得出來——而這正是他要的：對手可以抄走你的每一句台詞，但抄不走一片森林。</p>
+    <p>這也回答了他從第六章一路帶著的那個問題：在九千個人裡，憑什麼是你？<strong>憑你這裡的人，在做什麼。</strong></p>
+  </div>
+
+  <a class="echo rv" href="#ch3">↩ 呼應第三章 <span>同一間健身房，第二次走進去。這一次他看的不是器材，是人。</span></a>
+</article>
+
+<section class="pull rv">
+  <div class="pull__in">
+    <span class="mark"></span>
+    <q>話術可以被複製。<br>一片森林不行。</q>
+    <span class="who">第八章 · 人是環境的產物</span>
+  </div>
+</section>
+
+<!-- ================= 第九章 ================= -->
+<article class="chapter" id="ch9">
+  <header class="chopen rv">
+    <div class="chopen__num">09</div>
+    <h2 class="chopen__title">一百面鏡子</h2>
+    <div class="chopen__meta">
+      <span class="rd">第九章 · Round 04 · 證據</span>
+      <p class="dek">他手上本來就有一座案例資料庫。難的不是收集，是怎麼用。</p>
+    </div>
+  </header>
+
+  <div class="panel rv">
+    <figure>
+      <img src="panels/ch09.webp" alt="巨大的黑色牆面上排列著上百個發光的小方格，每格裡是一個不同行業工作者的身影；一位訪客站在牆前仰望，其中一格映出他自己的輪廓。" width="1600" height="900" loading="lazy">
+      <p class="nar">三百六十行，行行出狀元。</p>
+    </figure>
+    <figcaption>09 · 01　證據牆／一百面鏡子</figcaption>
+  </div>
+
+  <div class="talk rv">
+    <blockquote class="bubble"><p>最冷門的行業、最熱門的行業；上市櫃公司、跨國企業、個人工作室，甚至一個大學剛畢業的創業者——我要一百個以上的真實案例，直接攤在他眼前。</p><cite>大樹</cite></blockquote>
+    <blockquote class="bubble bubble--shout"><p>你告訴我，who are you？<br>如果從販夫走卒到達官顯貴都在這裡成長了，<br>你憑什麼覺得你不需要？</p><cite>大樹 · 他要的殺傷力</cite></blockquote>
+  </div>
+
+  <div class="prose rv">
+    <p>但他很快自己修正了用法——這是整段對話裡，他思考層次最高的一次轉彎。</p>
+    <p>這面牆最強的功能，其實<strong>不是證明「我們很棒」</strong>。因為證明「我們很棒」還是在說服，而說服永遠會遇到防衛。這面牆真正的功能是：讓對方在其中一格，<em>看見自己的影子</em>。</p>
+    <p>他會在那一百格裡面找到一個跟他規模相近、行業相近、困境相近的人。然後他心裡自己會冒出那個問題——<strong>「那他到底做了什麼？」</strong></p>
+    <p>問出這句話的那一刻，主導權就換手了。不是你在推銷，是他在探索。案例牆從一份證據，變成一套<strong>自我發現機制</strong>。</p>
+  </div>
+
+  <div class="aside rv">
+    <b>他觀察到的另一種證據，更安靜。</b>來賓來參訪的時候，會看見各行各業的人坐在同一個空間裡。他的腦袋自己就會開始運轉：「為什麼這些優秀的人願意來？」然後是第二句：「我願不願意，被這些優秀的人看見？」——沒有人需要說任何一句話。
+  </div>
+
+  <a class="echo rv" href="#ch1">↩ 呼應第一章 <span>認知的牢籠打不開，是因為鑰匙從來不在你手上。它在他自己手上。</span></a>
+</article>
+
+<section class="pull rv">
+  <div class="pull__in">
+    <span class="mark"></span>
+    <q>不是說服他相信我們。<br>是讓他在別人的故事裡，認出自己。</q>
+    <span class="who">第九章 · 一百面鏡子</span>
+  </div>
+</section>
+
+<!-- ================= 第十章 ================= -->
+<article class="chapter" id="ch10">
+  <header class="chopen rv">
+    <div class="chopen__num">10</div>
+    <h2 class="chopen__title">第一次的美好</h2>
+    <div class="chopen__meta">
+      <span class="rd">第十章 · Round 04 · 把它變成可執行的流程</span>
+      <p class="dek">哲學講完了。接下來是他真正要交付的東西。</p>
+    </div>
+  </header>
+
+  <div class="talk rv">
+    <blockquote class="bubble"><p>一切的最源頭，是我們得設計一個跟我們<strong>初次接觸的美好體驗跟流程</strong>。</p><cite>大樹</cite></blockquote>
+  </div>
+
+  <div class="panel rv">
+    <figure>
+      <img src="panels/ch10.webp" alt="晨光灑滿的咖啡廳窗邊，男子與一位年輕創業者隔著木桌交談，年輕人身體前傾專注聆聽。" width="1600" height="900" loading="lazy">
+      <p class="nar">它可以發生在任何地方。但它必須是被設計過的。</p>
+    </figure>
+    <figcaption>10 · 01　清晨／第一次見面</figcaption>
+  </div>
+
+  <div class="prose rv">
+    <p>它可以在正式例會，可以在一場咖啡會議，也可以在一場線上會議。地點不重要，重要的是——<strong>它有步驟、有節奏、有計畫</strong>。一個人第一次接觸你的團隊，他帶走的感覺是「我被尊重了、我有收穫」，還是「我被推銷了」，決定了後面所有的事。</p>
+    <p>然後他丟出了那個已經準備很久的東西。</p>
+  </div>
+
+  <div class="panel rv">
+    <figure>
+      <img src="panels/ch11.webp" alt="暗室中，男子與年輕創業者之間浮著一張巨大的半透明藍色光網，節點與線條構成城市與樹木交融的圖像，光沿著枝幹流動。" width="1600" height="900" loading="lazy">
+      <p class="nar">你的專業，在這張地圖上長什麼樣子。</p>
+      <span class="sfx">閃</span>
+    </figure>
+    <figcaption>10 · 02　產業版圖／夢想開始的地方</figcaption>
+  </div>
+
+  <div class="talk rv">
+    <blockquote class="bubble"><p>你告訴我你是什麼專業、什麼層級，我立刻用 AI 生成你的產業版圖——<strong>如果你加入，這會是你的戰場，這會是你夢想開始的地方。</strong></p><cite>大樹</cite></blockquote>
+  </div>
+
+  <div class="prose rv">
+    <p>這一步的厲害之處在於，它不是在講「我們有多好」，而是在講<strong>「你會變成什麼樣子」</strong>。它把一個抽象的承諾，變成一張看得見的個人化地圖。</p>
+    <p>接著是最後一道機關：篩選。而且是自動的。</p>
+  </div>
+
+  <div class="talk rv">
+    <blockquote class="bubble bubble--shout"><p>走到我面前的人，<br>已經知道自己不足、已經渴望學習、已經看過成功的案例。<br>他只剩下一個問題——<br>我還需要具備什麼條件，才可以加入你的團隊？</p><cite>大樹 · 他要的流程終點</cite></blockquote>
+  </div>
+
+  <div class="prose rv">
+    <p>他的時間，只留給真正想成長的人。這不是傲慢，這是他從第五章一路推下來的必然結果：既然不強迫、不威脅、不誘導，那就必須讓對的人自己浮出來。</p>
+  </div>
+
+  <a class="echo rv" href="#ch1">↩ 呼應第一章 <span>北極星：讓他在加入以前，就先感受到價值。十章之後，它變成了一套可以執行的流程。</span></a>
+</article>
+
+<section class="pull rv">
+  <div class="pull__in">
+    <span class="mark"></span>
+    <q>他不是被拉進來的。<br>他是自己走進來的。</q>
+    <span class="who">第十章 · 第一次的美好</span>
+  </div>
+</section>
+
+<!-- ================= 終章 ================= -->
+<article class="chapter" id="ch11">
+  <header class="chopen rv">
+    <div class="chopen__num">終</div>
+    <h2 class="chopen__title">造林</h2>
+    <div class="chopen__meta">
+      <span class="rd">終章 · 回到那個最好的問句</span>
+      <p class="dek">四段車程之後，所有的路都通向同一個問題。</p>
+    </div>
+  </header>
+
+  <div class="talk rv">
+    <blockquote class="bubble bubble--ai"><p>那麼，真正該回答的問題其實是——<strong>為什麼值得選擇你們這個團隊？</strong></p><cite>AI</cite></blockquote>
+    <blockquote class="bubble bubble--shout"><p>對，你現在終於抓到重點了。<br>這才是一個好問句。</p><cite>大樹</cite></blockquote>
+  </div>
+
+  <div class="prose rv">
+    <p>而他的答案，其實在第一章就已經說過了，只是那時候還太早，沒有人聽得懂：</p>
+  </div>
+
+  <div class="talk rv">
+    <blockquote class="bubble bubble--shout"><p>我們不是在找會員。<br>我們是在培養企業家。</p><cite>大樹</cite></blockquote>
+  </div>
+
+  <div class="panel rv">
+    <figure>
+      <img src="panels/ch12.webp" alt="破曉的山丘上，男子單膝跪地為一株新種下的樹苗培土，旁邊還有兩株幼樹，遠方是被晨光染成金粉色的城市天際線。" width="1600" height="900" loading="lazy">
+      <p class="nar">三支團隊，不是三份名單。</p>
+    </figure>
+    <figcaption>終 · 01　破曉／種下去</figcaption>
+  </div>
+
+  <div class="prose rv">
+    <p>三支團隊，是三片要從根長起來的環境。因為他在第八章已經想明白了：你沒有辦法一個一個把人改造成你要的樣子，你只能先把森林弄對，然後讓走進來的人自己往上長。</p>
+    <p>所以這件事的名字，其實不叫招募。<strong>叫造林。</strong></p>
+    <p>造林是慢的。它沒有辦法在一個週末衝出業績，它也不會因為你喊得比較大聲就長得比較快。它只服從一件事：時間，和那個願意先蹲下來把土壓實的人。</p>
+  </div>
+
+  <div class="prose rv">
+    <p>而他的使命，寫得比任何商業計畫都還要早——</p>
+  </div>
+
+  <div class="talk rv">
+    <blockquote class="bubble"><p>培育人才，發揮良好的影響力，促進世界更美好。</p><cite>大樹 · 這不是口號，是二十五年的方向</cite></blockquote>
+  </div>
+
+  <div class="prose rv">
+    <p>三個字：<strong>真實、良善、包容</strong>。四個不：<strong>不控制、不威脅、不貼標籤、不評斷</strong>。還有一句他常講的話——<em>每個人本來就是一份禮物，教練要做的，只是陪他把禮物打開。</em></p>
+    <p>所以他從來不做那盞刺眼的探照燈。</p>
+  </div>
+
+  <a class="echo rv" href="#ch0">↩ 呼應序章 <span>故事從一個願意聽完的深夜開始。它也在一盞不刺眼的燈旁邊結束。</span></a>
+</article>
+
+<section class="closing">
+  <img src="panels/ch13.webp" alt="夜色中的山坡小屋，只有一扇窗透出溫暖不刺眼的燈光，屋旁一棵老樹的葉子被燈光鑲上金邊，遠方城市在山下閃爍。" width="1600" height="900" loading="lazy">
+  <div class="closing__in">
+    <q>像一盞不刺眼的燈。<br>讓走進來的人，願意坐下，<br>把話說完。</q>
+    <p>森林不是一天長成的。<br>但它一定是從有人願意先種下去，才開始的。</p>
+    <p class="sig">— 全篇完 · 造林 —</p>
+  </div>
+</section>
+
+<!-- ================= 附錄 ================= -->
+<section class="appendix" id="map">
+  <div class="appendix__in">
+    <h2 class="rv">四輪對話 · 脈絡地圖</h2>
+    <p class="sub rv">Where every chapter came from</p>
+
+    <div class="mapwrap rv">
+    <table class="maptable">
+      <caption>四段對話裡的內容有重複、有跳躍。這張表是把它們攤平之後的對照——左邊是它發生的時間與地點，右邊是它在這個故事裡長成了哪一章。</caption>
+      <thead>
+        <tr><th>輪次 / 場景</th><th>當時談的東西</th><th>成為哪一章</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Round 01<br>家中</td><td><b>被聽見</b>、認知飽和、認知市場 vs 人口市場、AI 天才兒童、將軍手下沒有兵、四大支柱、北極星、不准只順著我</td><td>序章、第一章、第二章</td></tr>
+        <tr><td>Round 02<br>南下高雄</td><td><b>企業健身房</b>、全球連鎖加盟系統、知道 vs 做到、因何而來就為何而去、20%×20%×20%、不能當戰友也可以當朋友</td><td>第三章、第四章</td></tr>
+        <tr><td>Round 03<br>往嘉義</td><td><b>大樹的 BNI</b>、選人比改造人重要、從根建立文化、三支團隊的目標、資料分級（觀察／待查證／假設）</td><td>第四章、第五章、終章</td></tr>
+        <tr><td>Round 04<br>嘉義回程</td><td><b>九千人紅海</b>、最大的誤區、否決話術層級、人是環境的產物、一百個案例、第一次美好體驗、AI 產業版圖、自動過篩、為什麼選擇我們</td><td>第六章 → 第十章</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <div class="lexicon rv">
+      <div class="lex"><h3>認知市場</h3><p>要突破的不是「認識的人不夠多」，而是「他腦中已經有一個過時的答案」。</p></div>
+      <div class="lex"><h3>企業健身房</h3><p>你練哪塊肌肉自己決定，但有使用說明書，而且你是來流汗的。</p></div>
+      <div class="lex"><h3>天才兒童</h3><p>AI 能扮演任何專家，卻不能替你過人生。責任不能外包。</p></div>
+      <div class="lex"><h3>知道 vs 做到</h3><p>他們不是不知道有效，是做不到要求。這才是最大的問題。</p></div>
+      <div class="lex"><h3>因何而來，為何而去</h3><p>研究留存，要問的是「人為什麼留下」，不是只問為什麼離開。</p></div>
+      <div class="lex"><h3>20% × 20% × 20%</h3><p>主動學習、主動分享、持續貢獻，層層縮小。標註為觀察，不是統計。</p></div>
+      <div class="lex"><h3>不被信任是最大的懲罰</h3><p>不需要管理者。信任的增減，是當事人自己一點一滴造成的。</p></div>
+      <div class="lex"><h3>不能當戰友，也可以當朋友</h3><p>關係可以保留，但時間與資源有先後順序。</p></div>
+      <div class="lex"><h3>最大的誤區</h3><p>「你們來找我，代表你們需要我。」——遇到巨人卻以為巨人需要自己。</p></div>
+      <div class="lex"><h3>人是環境的產物</h3><p>最強的人都在做的動作，新人不問為什麼就會跟著做。文化驅動，不是話術驅動。</p></div>
+      <div class="lex"><h3>一百面鏡子</h3><p>案例牆的功能不是證明我們很棒，是讓他在裡面認出自己。</p></div>
+      <div class="lex"><h3>第一次的美好體驗</h3><p>例會、咖啡會、線上會議都可以，但必須是被設計過的流程。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 作者的話 ================= -->
+<section class="creed">
+  <div class="creed__grid">
+    <div class="rv">
+      <h2>底層作業系統</h2>
+      <div class="prose">
+        <p>這十二章讀起來像商業策略，但它其實不是從商業長出來的。它是從一套更早、更固執的東西長出來的——一個人二十五年來對待人的方式。</p>
+        <p><strong>使命：</strong>培育人才，發揮良好的影響力，促進世界更美好。</p>
+        <p><strong>核心精神：</strong>真實（不假、不演、不操控、不粉飾）／良善（先看見人，再處理問題）／包容（不批判、不否定、不比較）。</p>
+        <p><strong>方法論：</strong>禮物諮詢法——每個人本來就是禮物，教練的角色是陪對方把禮物打開；心性教育——行為是果，心性是因。</p>
+        <p>把這一頁放在最後，是因為只有讀完前面十二章，才會明白為什麼他不用高壓、不用利誘、不用話術。那不是策略選擇，那是他沒有別的選項。</p>
+      </div>
+    </div>
+    <div class="rv">
+      <h2 style="font-size:clamp(26px,3.6vw,38px)">TREE-6　回答模型</h2>
+      <ul class="tree6">
+        <li><b>T</b><span>放大觀念<i>提升格局，不困在單一事件裡。</i></span></li>
+        <li><b>R</b><span>重構問題<i>回到本質，換掉錯的題目。</i></span></li>
+        <li><b>E</b><span>理解情緒<i>先看見人，再看見問題。</i></span></li>
+        <li><b>E</b><span>啟發洞察<i>引導對方自己想通，而不是給答案。</i></span></li>
+        <li><b>＋</b><span>指出更善的選項<i>不強迫。</i></span></li>
+        <li><b>＋</b><span>保留自主空間<i>尊重選擇。</i></span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p><b>造林</b>　一個人、四段車程，與一片還沒長出來的森林。<br>
+  故事內容整理自吳大樹教練四輪對話全文；所有對白皆出自其本人原話。</p>
+</footer>
+
+<script>
+(function(){
+  var bar=document.getElementById('progress');
+  function onScroll(){
+    var h=document.documentElement;
+    var p=h.scrollTop/(h.scrollHeight-h.clientHeight||1);
+    bar.style.width=(p*100).toFixed(2)+'%';
+  }
+  document.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  var toc=document.getElementById('toc');
+  var openBtn=document.getElementById('tocOpen');
+  var closeBtn=document.getElementById('tocClose');
+  function open(){toc.setAttribute('open','');closeBtn.focus();document.body.style.overflow='hidden';}
+  function close(){toc.removeAttribute('open');openBtn.focus();document.body.style.overflow='';}
+  openBtn.addEventListener('click',open);
+  closeBtn.addEventListener('click',close);
+  toc.addEventListener('click',function(e){if(e.target.closest('a'))close();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&toc.hasAttribute('open'))close();});
+
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var els=[].slice.call(document.querySelectorAll('.rv'));
+  if(reduce||!('IntersectionObserver'in window)){els.forEach(function(el){el.classList.add('in');});}
+  else{
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});
+    },{rootMargin:'0px 0px -8% 0px',threshold:.06});
+    els.forEach(function(el){io.observe(el);});
+  }
+})();
+</script>
+</body>
+</html>

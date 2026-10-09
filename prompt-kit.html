@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>漫畫風格提示詞手冊 — 《造林》畫風複製包</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&family=Noto+Serif+TC:wght@600;700;900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0c0c0f; --ink-2:#121216; --ink-3:#1b1b21;
+  --text:#e8e4dc; --muted:#9a948a; --gold:#c9a227; --gold-soft:#e0c16a;
+  --rule:rgba(233,228,220,.14);
+  --serif:"Noto Serif TC","Songti TC",serif;
+  --sans:"Noto Sans TC","PingFang TC",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,monospace;
+  --fs-floor:clamp(19px,2.6vw,27px);
+  --fs-mid:clamp(22px,2.9vw,30px);
+  --fs-big:clamp(25px,3.4vw,36px);
+  --maxw:1080px;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--text);font-family:var(--sans);font-weight:330;
+  font-size:var(--fs-floor);line-height:1.9;-webkit-font-smoothing:antialiased;
+  background-image:radial-gradient(1200px 600px at 50% -10%,rgba(201,162,39,.10),transparent 70%)}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 clamp(18px,5vw,40px)}
+header.top{padding:clamp(60px,11vw,120px) 0 clamp(30px,6vw,56px);border-bottom:1px solid var(--rule)}
+.kicker{font-family:var(--mono);letter-spacing:.2em;color:var(--gold);font-size:var(--fs-floor);text-transform:uppercase;margin:0 0 20px}
+h1{font-family:var(--serif);font-weight:900;font-size:clamp(38px,7vw,74px);line-height:1.22;margin:0 0 22px;letter-spacing:.02em}
+.lead{font-size:var(--fs-mid);color:#d9d4ca;max-width:24em;margin:0}
+h2{font-family:var(--serif);font-weight:700;font-size:var(--fs-big);margin:clamp(56px,9vw,96px) 0 10px;letter-spacing:.02em}
+h2 .n{font-family:var(--mono);color:var(--gold);font-size:var(--fs-floor);display:block;letter-spacing:.18em;margin-bottom:10px;font-weight:500}
+h3{font-family:var(--serif);font-weight:700;font-size:var(--fs-mid);margin:0}
+p{max-width:26em}
+.sub{color:var(--muted)}
+pre{white-space:pre-wrap;word-break:break-word;font-family:var(--mono);font-size:max(17px,calc(var(--fs-floor) * .86));
+  line-height:1.82;background:var(--ink-2);border:1px solid var(--rule);border-left:4px solid var(--gold);
+  padding:clamp(18px,3.4vw,30px);border-radius:10px;color:#ded9cf;margin:20px 0 14px;overflow-x:auto}
+button.copy{font-family:var(--sans);font-size:var(--fs-floor);font-weight:500;color:var(--ink);background:var(--gold-soft);
+  border:0;border-radius:999px;padding:.62em 1.5em;cursor:pointer;transition:.18s}
+button.copy:hover{background:#fff}
+button.copy.ok{background:#7fae6a;color:#0c0c0f}
+.block{border:1px solid var(--rule);border-radius:14px;padding:clamp(20px,4vw,38px);margin:26px 0;background:var(--ink-2)}
+.block h3{margin-bottom:8px}
+.why{color:var(--muted);font-size:var(--fs-floor);max-width:26em}
+ul{padding-left:1.15em;max-width:26em}
+li{margin:.55em 0}
+li b{color:var(--gold-soft);font-weight:500}
+.p{border-top:1px solid var(--rule);padding:34px 0}
+.p header{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
+.tag{font-family:var(--mono);color:var(--gold);letter-spacing:.14em;font-size:var(--fs-floor)}
+table{width:100%;border-collapse:collapse;margin:20px 0;font-size:var(--fs-floor)}
+td,th{border-bottom:1px solid var(--rule);padding:16px 14px;text-align:left;vertical-align:top}
+th{font-family:var(--mono);color:var(--gold);font-weight:500;letter-spacing:.1em}
+.scroll{overflow-x:auto}
+footer{border-top:1px solid var(--rule);margin-top:clamp(60px,10vw,110px);padding:44px 0 90px;color:var(--muted)}
+a{color:var(--gold-soft)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="top">
+  <p class="kicker">PROMPT KIT / 畫風複製包</p>
+  <h1>漫畫風格<br>提示詞手冊</h1>
+  <p class="lead">把《造林》那十五張圖的畫風，拆成四塊可以重複貼上的積木。換掉中間那一塊，就是你簡報的下一頁。</p>
+</header>
+
+<h2><span class="n">THE FORMULA</span>一句話講完：四塊積木</h2>
+<p>每一張圖的提示詞，都是同樣四段拼起來的。<b>第一、第二、第四段永遠不變</b>（原封不動貼），<b>只有第三段換</b>。這就是為什麼十五張圖看起來像同一個畫師畫的、同一個人從頭演到尾。</p>
+
+<div class="block">
+  <h3>① 風格鎖 — 決定「像誰畫的」</h3>
+  <p class="why">每張都貼，一個字都不要改。前半是要什麼（日式青年漫畫、賽璐璐上色、新海誠式的光），後半是不要什麼（不要照片、不要 3D）。少了後半，出來的圖十次有八次會變成 3D 渲染或真人照片。</p>
+  <pre id="b1">2D anime illustration, hand-drawn Japanese seinen manga key visual, cel-shaded in the style of Makoto Shinkai backgrounds combined with realistic adult anime character art — flat cel shading, crisp black ink outlines, luminous painted lighting, cinematic composition, NOT photorealistic, NOT a 3D render, NOT a photograph.</pre>
+  <button class="copy" data-t="b1">複製風格鎖</button>
+</div>
+
+<div class="block">
+  <h3>② 角色鎖 — 決定「臉不會跑掉」</h3>
+  <p class="why">同一個人要在十幾張圖裡出現，就得把他的長相寫死：髮型、鬢角、眉毛、眼神、臉型、穿什麼。一旦定了就整份簡報都用同一段，不要這張寫「深藍西裝」下張寫「藍色西裝」。要換成你自己的角色，只改這一段裡的形容詞就好。沒有人的純風景頁，把這段整段刪掉、末尾加 <b>painted background art, no people</b>。</p>
+  <pre id="b2">The recurring main character: a Taiwanese businessman in his late forties drawn as an anime character — short neat black hair swept back with a touch of grey at the temples, sharp calm eyes, thick straight eyebrows, clean-shaven, strong jaw, wearing a dark navy tailored suit with a white open-collar shirt and no tie.</pre>
+  <button class="copy" data-t="b2">複製角色鎖</button>
+</div>
+
+<div class="block">
+  <h3>③ 場景 — 唯一要動腦的一段</h3>
+  <p class="why">這是你每一頁真正的內容。寫法固定六個格子，照順序串成三到五句英文，大約 40～70 字：</p>
+  <ul>
+    <li><b>地點</b>：夜裡的國道車內 / 昏暗的健身房 / 玻璃帷幕會議室</li>
+    <li><b>時間與光</b>：破曉前、鈉燈掃過、吊燈打下的光池、逆光</li>
+    <li><b>人在做什麼</b>：握著方向盤、雙手插口袋站著看、伸手接住</li>
+    <li><b>鏡頭</b>：四分之三側臉、過肩、由下往上、遠景</li>
+    <li><b>畫面裡的關鍵物件</b>：擋風玻璃上的雨痕、槓鈴、幼苗、一百面鏡子</li>
+    <li><b>情緒</b>：沉靜、敬意、孤獨而壯闊、鬆一口氣</li>
+  </ul>
+</div>
+
+<div class="block">
+  <h3>④ 負向鎖 — 圖上絕對不要有字</h3>
+  <p class="why">做簡報這段最重要。AI 畫出來的中文字幾乎都是亂碼，而且會佔掉你要放標題的位置。一律讓圖是純畫面，文字用簡報軟體自己疊上去——這樣你要改字、改語言、改字體，都不用重畫圖。</p>
+  <pre id="b4">No text, no lettering, no letters, no numbers, no captions, no logos, no signage, no watermark, no speech bubbles.</pre>
+  <button class="copy" data-t="b4">複製負向鎖</button>
+</div>
+
+<h2><span class="n">TEMPLATE</span>完整模板（拿去就能用）</h2>
+<p>複製下面整段，把中括號那行換成你這一頁的場景，就是一張圖。</p>
+<pre id="tpl">2D anime illustration, hand-drawn Japanese seinen manga key visual, cel-shaded in the style of Makoto Shinkai backgrounds combined with realistic adult anime character art — flat cel shading, crisp black ink outlines, luminous painted lighting, cinematic composition, NOT photorealistic, NOT a 3D render, NOT a photograph.
+
+The recurring main character: a Taiwanese businessman in his late forties drawn as an anime character — short neat black hair swept back with a touch of grey at the temples, sharp calm eyes, thick straight eyebrows, clean-shaven, strong jaw, wearing a dark navy tailored suit with a white open-collar shirt and no tie.
+
+[SCENE — 這裡換成你這一頁的畫面：地點・時間・光線・人物動作・鏡頭角度・情緒]
+
+No text, no lettering, no letters, no numbers, no captions, no logos, no signage, no watermark, no speech bubbles.</pre>
+<button class="copy" data-t="tpl">複製完整模板</button>
+
+<h2><span class="n">WORKFLOW</span>用 notebook 做簡報的流程</h2>
+<div class="scroll">
+<table>
+  <tr><th>步驟</th><th>你做什麼</th></tr>
+  <tr><td>1</td><td>把你的原始逐字稿丟進 notebook，請它整理成簡報大綱：<b>每一頁一個觀點、一句標題、一句副標</b>。先只產文字，不要碰圖。</td></tr>
+  <tr><td>2</td><td>針對每一頁，請它再產出一行<b>英文場景句</b>，並明講規則：「只描述畫面，不要風格詞、不要文字、40 到 70 字、包含地點／光線／動作／鏡頭／情緒」。</td></tr>
+  <tr><td>3</td><td>把那行場景句貼進上面的模板中括號位置。一頁一段，全部排好再一次出圖——同一批出，風格最穩。</td></tr>
+  <tr><td>4</td><td>出圖比例固定 <b>16:9</b>（跟投影片同比例，不用裁，也不會被裁掉臉）。本手冊這十五張全部是 16:9。</td></tr>
+  <tr><td>5</td><td>圖鋪滿整頁當背景，文字疊在上面。場景句裡刻意留一邊空（例如「主角偏右站，左側是空曠的天空」），左邊那塊天空就是你放標題的地方。</td></tr>
+  <tr><td>6</td><td>文字壓在圖上看不清楚時，不要重畫圖：在圖上加一層由深到透明的漸層遮罩，字立刻清楚。</td></tr>
+</table>
+</div>
+
+<h2><span class="n">TROUBLESHOOTING</span>出錯了怎麼修</h2>
+<div class="scroll">
+<table>
+  <tr><th>症狀</th><th>修法</th></tr>
+  <tr><td>變成真人照片或 3D 電影感</td><td>風格鎖那段沒貼完整，尤其是 <b>NOT photorealistic, NOT a 3D render, NOT a photograph</b> 這三個否定詞，一定要留著。</td></tr>
+  <tr><td>同一個人每張臉都不一樣</td><td>角色鎖逐字相同地貼進每一張；髮型、眉毛、服裝顏色的用字不要換同義詞。仍然飄的話，把最滿意的那張當參考圖餵進去再生成。</td></tr>
+  <tr><td>圖上長出亂碼文字、招牌、浮水印</td><td>負向鎖那整串一字不漏貼上；場景句裡也不要寫「一塊寫著⋯⋯的看板」。</td></tr>
+  <tr><td>畫面太滿，標題沒地方放</td><td>在場景句最後補一句：<b>wide cinematic composition, subject placed to the right, large empty sky on the left</b>。</td></tr>
+  <tr><td>氣氛太亮、不夠有戲</td><td>補光線與情緒詞：<b>deep shadows, warm gold rim light, melancholic and epic mood</b>。這是整套圖的靈魂，不是裝飾。</td></tr>
+  <tr><td>人物是東方臉但畫成西方人</td><td>角色鎖裡明寫國籍與年齡層（Taiwanese, late forties），比只寫 businessman 穩很多。</td></tr>
+</table>
+</div>
+
+<h2><span class="n">THE 15</span>實例：網頁那十五張的原始提示詞</h2>
+<p class="sub">直接看成品怎麼寫的，最快。每一段都可以整段複製，改中間的場景就變成你的。</p>
+
+    <article class="p">
+      <header><span class="tag">cover</span><h3>封面・夜裡的國道</h3></header>
+      <pre id="p-cover">2D anime illustration, hand-drawn Japanese seinen manga key visual, cel-shaded in the style of Makoto Shinkai backgrounds combined with realistic adult anime character art — flat cel shading, crisp black ink outlines, luminous painted lighting, cinematic composition, NOT photorealistic, NOT a 3D render, NOT a photograph. Cinematic view from inside a car at night on a Taiwanese freeway after rain. The recurring main character: a Taiwanese businessman in his late forties drawn as an anime character — short neat black hair swept back with a touch of grey at the temples, sharp calm eyes, thick straight eyebrows, clean-shaven, strong jaw, wearing a dark navy tailored suit with a white open-collar shirt and no tie. He is at the wheel, seen in three-quarter profile, face lit in passing sweeps of orange sodium lamplight, one hand on the steering wheel, calm and focused. Through the windshield: wet black asphalt mirroring endless streaks of light, taillights smeared into ribbons, a distant glowing city skyline under a deep indigo sky just before dawn. Soft green glow of the dashboard. A phone rests on the mount, screen faintly lit. Deep shadows, warm gold highlights, melancholic and epic mood. No text, no lettering, no letters, no numbers, no captions, no logos, no signage, no watermark, no speech bubbles.</pre>
+      <button class="copy" data-t="p-cover">複製這一張的提示詞</button>
+    </article>
+
+    <article class="p">
+      <header><span class="tag">ch01</span><h3>序章・有人願意聽</h3></header>
+      <pre id="p-ch01">2D anime illustration, hand-drawn Japanese seinen manga key visual, cel-shaded in the style of Makoto Shinkai backgrounds combined with realistic adult anime character art — flat cel shading, crisp black ink outlines, luminous painted lighting, cinematic composition, NOT photorealistic, NOT a 3D render, NOT a photograph. The recurring main character: a Taiwanese businessman in his late forties drawn as an anime character — short neat black hair swept back with a touch of grey at the temples, sharp calm eyes, thick straight eyebrows, clean-shaven, strong jaw, wearing a dark navy tailored suit with a white open-collar shirt and no tie. He stands pressing one open palm against an enormous invisible glass wall in a city plaza at dusk. On the far side of the glass, a crowd of blurred business people walk past without seeing him, their faces turned away, each of them wrapped in a faint cold blue haze. His reflection is repeated many times across the glass surface. Cold blue city light versus a single warm gold lamp behind him. Melancholic, powerful, a sense of an invisible barrier of assumption. No text, no lettering, no letters, no numbers, no captions, no logos, no signage, no watermark, no speech bubbles.</pre>
+      <button class="copy" data-t="p-ch01">複製這一張的提示詞</button>
+    </article>
+
+    <article class="p">
+      <header><span class="tag">ch02</span><h3>01 認知的牢籠</h3></header>
+      <pre id="p-ch02">2D anime illustration, hand-drawn Japanese seinen manga key visual, cel-shaded in the style of Makoto Shinkai backgrounds combined with realistic adult anime character art — flat cel shading, crisp black ink outlines, luminous painted lighting, cinematic composition, NOT photorealistic, NOT a 3D render, NOT a photograph. The recurring main character: a Taiwanese businessman in his late forties drawn as an anime character — short neat black hair swept back with a touch of grey at the temples, sharp calm eyes, thick straight eyebrows, clean-shaven, strong jaw, wearing a dark navy tailored suit with a white open-collar shirt and no tie. He sits at a dark wooden desk late at night facing a small translucent child made entirely of soft blue light, sitting cross-legged on the desk. Behind the glowing child unfolds an immense luminous nebula of knowledge — constellations, floating geometric shapes, branching light lines like neurons and tree roots filling the dark room. The man looks at the light-child with gentle curiosity; the child reaches out a tiny hand. Warm desk lamp on the right, cold blue radiance on the left. Wondrous, tender, slightly sacred mood. No text, no lettering, no letters, no numbers, no captions, no logos, no signage, no watermark, no speech bubbles.</pre>
+      <button class="copy" data-t="p-ch02">複製這一張的提示詞</button>
+    </article>
+
+    <article class="p">
+      <header><span class="tag">ch03</span><h3>02 天才兒童</h3></header>
+      <pre id="p-ch03">2D anime illustration, hand-drawn Japanese seinen manga key visual, cel-shaded in the style of Makoto Shinkai backgrounds combined with realistic adult anime character art — flat cel shading, crisp black ink outlines, luminous painted lighting, cinematic composition, NOT photorealistic, NOT a 3D render, NOT a photograph. The recurring main character: a Taiwanese businessman in his late forties drawn as an anime character — short neat black hair swept back with a touch of grey at the temples, sharp calm eyes, thick straight eyebrows, clean-shaven, strong jaw, wearing a dark navy tailored suit with a white open-collar shirt and no tie. He stands in a suit inside a dim industrial gym at night, hands in pockets, watching. Around him, disciplined athletic people in workout clothes train hard under hanging lamps — one lifting a heavy barbell, one on a rowing machine, sweat and chalk dust drifting in shafts of light. A huge floor-to-ceiling window shows a glittering Taiwanese city skyline beyond. Steel, sweat, amber light pools, deep black shadows. Quiet respect, discipline, effort. No text, no lettering, no letters, no numbers, no captions, no logos, no signage, no watermark, no speech bubbles.</pre>
+      <button class="copy" data-t="p-ch03">複製這一張的提示詞</button>
+    </article>
+
+    <article class="p">
+      <header><span class="tag">ch04</span><h3>03 企業健身房</h3></header>
+      <pre id="p-ch04">2D anime illustration, hand-drawn Japanese seinen manga key visual, cel-shaded in the style of Makoto Shinkai backgrounds combined with realistic adult anime character art — flat cel shading, crisp black ink outlines, luminous painted lighting, cinematic composition, NOT photorealistic, NOT a 3D render, NOT a photograph. The recurring main character: a Taiwanese businessman in his late forties drawn as an anime character — short neat black hair swept back with a touch of grey at the temples, sharp calm eyes, thick straight eyebrows, clean-shaven, strong jaw, wearing a dark navy tailored suit with a white open-collar shirt and no tie. Wide symbolic composition: he stands at the edge of a deep dark chasm. On the opposite cliff, bathed in golden dawn light, stands an idealized stronger version of himself, confident and upright. Between them a broken stone bridge, its middle section collapsed into the abyss, fragments floating. Fog pours through the gap. His side is cold and blue, the far side warm and gold. Longing, honesty, the distance between knowing and doing. No text, no lettering, no letters, no numbers, no captions, no logos, no signage, no watermark, no speech bubbles.</pre>
+      <button class="copy" data-t="p-ch04">複製這一張的提示詞</button>
+    </article>
+
+    <article class="p">
+      <header><span class="tag">ch05</span><h3>04 知道與做到之間</h3></header>
+      <pre id="p-ch05">2D anime illustration, hand-drawn Japanese seinen manga key visual, cel-shaded in the style of Makoto Shinkai backgrounds combined with realistic adult anime character art — flat cel shading, crisp black ink outlines, luminous painted lighting, cinematic composition, NOT photorealistic, NOT a 3D render, NOT a photograph. The recurring main character: a Taiwanese businessman in his late forties drawn as an anime character — short neat black hair swept back with a touch of grey at the temples, sharp calm eyes, thick straight eyebrows, clean-shaven, strong jaw, wearing a dark navy tailored suit with a white open-collar shirt and no tie. Close composition: he opens both hands, palms up, releasing a fine chain that is dissolving into drifting golden particles and rising light. Around him, in soft focus, several entrepreneurs walk away in different directions under their own umbrellas through light rain, each choosing their own road. He does not reach out to stop anyone; his expression is calm, warm, a little sad but at peace. Evening rain, wet pavement reflections, warm street lamps. No text, no lettering, no letters, no numbers, no captions, no logos, no signage, no watermark, no speech bubbles.</pre>
+      <button class="copy" data-t="p-ch05">複製這一張的提示詞</button>
+    </article>
+
+    <article class="p">
+      <header><span class="tag">ch06</span><h3>05 沒有人想管你</h3></header>
+      <pre id="p-ch06">2D anime illustration, hand-drawn Japanese seinen manga key visual, cel-shaded in the style of Makoto Shinkai backgrounds combined with realistic adult anime character art — flat cel shading, crisp black ink outlines, luminous painted lighting, cinematic composition, NOT photorealistic, NOT a 3D render, NOT a photograph. Dramatic high-angle wide shot. An endless crimson sea stretches to the horizon, its surface churning; thousands of tiny silhouetted figures thrash and wave in the red water, arms raised, all reaching toward the same far shore. On a dark rocky cliff in the foreground stands The recurring main character: a Taiwanese businessman in his late forties drawn as an anime character — short neat black hair swept back with a touch of grey at the temples, sharp calm eyes, thick straight eyebrows, clean-shaven, strong jaw, wearing a dark navy tailored suit with a white open-collar shirt and no tie. seen from behind, coat edge caught by the wind, looking down at the red ocean. Storm clouds, harsh backlight. Crimson is the only saturated colour in the frame; everything else is ink black and cold grey. Overwhelming, brutal, competitive. No text, no lettering, no letters, no numbers, no captions, no logos, no signage, no watermark, no speech bubbles.</pre>
+      <button class="copy" data-t="p-ch06">複製這一張的提示詞</button>
+    </article>
+
+    <article class="p">
+      <header><span class="tag">ch07</span><h3>06 九千人的紅海</h3></header>
+      <pre id="p-ch07">2D anime illustration, hand-drawn Japanese seinen manga key visual, cel-shaded in the style of Makoto Shinkai backgrounds combined with realistic adult anime character art — flat cel shading, crisp black ink outlines, luminous painted lighting, cinematic composition, NOT photorealistic, NOT a 3D render, NOT a photograph. Interior of a car driving through a long highway tunnel at night. The recurring main character: a Taiwanese businessman in his late forties drawn as an anime character — short neat black hair swept back with a touch of grey at the temples, sharp calm eyes, thick straight eyebrows, clean-shaven, strong jaw, wearing a dark navy tailored suit with a white open-collar shirt and no tie. is at the wheel seen from the front passenger seat, brow furrowed, jaw tight, shaking his head slightly in dissatisfaction. Through the windshield the tunnel stretches away forever, identical orange lamps repeating into infinity with no exit in sight, the ceiling ribs flickering past. Monotonous amber glow on his face, deep shadows. Frustration, a wall that cannot be broken by more of the same. No text, no lettering, no letters, no numbers, no captions, no logos, no signage, no watermark, no speech bubbles.</pre>
+      <button class="copy" data-t="p-ch07">複製這一張的提示詞</button>
+    </article>
+
+    <article class="p">
+      <header><span class="tag">ch08a</span><h3>07 森林裡的幼苗</h3></header>
+      <pre id="p-ch08a">2D anime illustration, hand-drawn Japanese seinen manga key visual, cel-shaded in the style of Makoto Shinkai backgrounds combined with realistic adult anime character art — flat cel shading, crisp black ink outlines, luminous painted lighting, cinematic composition, NOT photorealistic, NOT a 3D render, NOT a photograph. A vast ancient forest at sunrise, enormous old trees with thick trunks rising into golden mist, shafts of warm light falling through the high canopy. In the centre of the light, one small young sapling grows straight upward, its fresh leaves glowing, surrounded and sheltered by the giants. Drifting pollen and dust motes catch the sun. Birds high above. Reverent, alive, breathtaking scale. Painted background art, no people. No text, no lettering, no letters, no numbers, no captions, no logos, no signage, no watermark, no speech bubbles.</pre>
+      <button class="copy" data-t="p-ch08a">複製這一張的提示詞</button>
+    </article>
+
+    <article class="p">
+      <header><span class="tag">ch08b</span><h3>07 話術的天花板</h3></header>
+      <pre id="p-ch08b">2D anime illustration, hand-drawn Japanese seinen manga key visual, cel-shaded in the style of Makoto Shinkai backgrounds combined with realistic adult anime character art — flat cel shading, crisp black ink outlines, luminous painted lighting, cinematic composition, NOT photorealistic, NOT a 3D render, NOT a photograph. Inside a bright disciplined gym in the morning. A nervous newcomer in plain clothes stands in the middle of a row of strong, focused, well-built people who are all performing the exact same training movement in perfect unison. Without being told, the newcomer has already begun copying the movement, a look of dawning determination on his face. Sunlight floods through tall windows behind them, haze in the air, long parallel shadows on the floor. Energy, unspoken culture, belonging. No text, no lettering, no letters, no numbers, no captions, no logos, no signage, no watermark, no speech bubbles.</pre>
+      <button class="copy" data-t="p-ch08b">複製這一張的提示詞</button>
+    </article>
+
+    <article class="p">
+      <header><span class="tag">ch09</span><h3>08 人是環境的產物</h3></header>
+      <pre id="p-ch09">2D anime illustration, hand-drawn Japanese seinen manga key visual, cel-shaded in the style of Makoto Shinkai backgrounds combined with realistic adult anime character art — flat cel shading, crisp black ink outlines, luminous painted lighting, cinematic composition, NOT photorealistic, NOT a 3D render, NOT a photograph. A colossal dark wall covered with more than a hundred small glowing rectangular frames arranged in a precise grid, each frame containing the warmly lit silhouette of a different worker — a chef, a welder, a dentist, a florist, a construction foreman, a programmer, a seamstress, a truck driver, an executive. A lone visitor in a business shirt stands small in the foreground with his back to us, looking up; in one frame near his eye level his own silhouette is reflected back at him. Cathedral-like scale, gold light on black, dust in the beams. Awe and self-recognition. No text, no lettering, no letters, no numbers, no captions, no logos, no signage, no watermark, no speech bubbles.</pre>
+      <button class="copy" data-t="p-ch09">複製這一張的提示詞</button>
+    </article>
+
+    <article class="p">
+      <header><span class="tag">ch10</span><h3>09 一百面鏡子</h3></header>
+      <pre id="p-ch10">2D anime illustration, hand-drawn Japanese seinen manga key visual, cel-shaded in the style of Makoto Shinkai backgrounds combined with realistic adult anime character art — flat cel shading, crisp black ink outlines, luminous painted lighting, cinematic composition, NOT photorealistic, NOT a 3D render, NOT a photograph. Morning light floods a quiet coffee shop by a large window. The recurring main character: a Taiwanese businessman in his late forties drawn as an anime character — short neat black hair swept back with a touch of grey at the temples, sharp calm eyes, thick straight eyebrows, clean-shaven, strong jaw, wearing a dark navy tailored suit with a white open-collar shirt and no tie. sits across a wooden table from a younger entrepreneur who leans forward, listening intently, hands around a cup. Two coffees, a small notebook, a plant on the sill. The coach is mid-sentence, relaxed, open palm gesture, genuinely warm. Golden sunlight, soft shadows, steam curling. Intimate, respectful, the feeling of a very good first conversation. No text, no lettering, no letters, no numbers, no captions, no logos, no signage, no watermark, no speech bubbles.</pre>
+      <button class="copy" data-t="p-ch10">複製這一張的提示詞</button>
+    </article>
+
+    <article class="p">
+      <header><span class="tag">ch11</span><h3>10 第一次的美好</h3></header>
+      <pre id="p-ch11">2D anime illustration, hand-drawn Japanese seinen manga key visual, cel-shaded in the style of Makoto Shinkai backgrounds combined with realistic adult anime character art — flat cel shading, crisp black ink outlines, luminous painted lighting, cinematic composition, NOT photorealistic, NOT a 3D render, NOT a photograph. The recurring main character: a Taiwanese businessman in his late forties drawn as an anime character — short neat black hair swept back with a touch of grey at the temples, sharp calm eyes, thick straight eyebrows, clean-shaven, strong jaw, wearing a dark navy tailored suit with a white open-collar shirt and no tie. and a younger entrepreneur stand facing each other in a dark room while a huge translucent blue holographic map floats between them in the air — a glowing network of nodes and connecting lines shaped like a city grid fused with the branching structure of a tree, pulses of light travelling along the branches. Both faces are lit from below by the blue glow, expressions of wonder and ambition. Volumetric light, particles. Futuristic but warm. No text, no lettering, no letters, no numbers, no captions, no logos, no signage, no watermark, no speech bubbles.</pre>
+      <button class="copy" data-t="p-ch11">複製這一張的提示詞</button>
+    </article>
+
+    <article class="p">
+      <header><span class="tag">ch12</span><h3>終章・造林</h3></header>
+      <pre id="p-ch12">2D anime illustration, hand-drawn Japanese seinen manga key visual, cel-shaded in the style of Makoto Shinkai backgrounds combined with realistic adult anime character art — flat cel shading, crisp black ink outlines, luminous painted lighting, cinematic composition, NOT photorealistic, NOT a 3D render, NOT a photograph. Dawn on a green hill above a Taiwanese city. The recurring main character: a Taiwanese businessman in his late forties drawn as an anime character — short neat black hair swept back with a touch of grey at the temples, sharp calm eyes, thick straight eyebrows, clean-shaven, strong jaw, wearing a dark navy tailored suit with a white open-collar shirt and no tie. kneels on one knee in the grass, sleeves rolled up, hands patting soil around the base of a freshly planted sapling. Two other young saplings stand nearby, staked and tied, their leaves catching the first gold light. Behind and below, the whole city skyline glows under a vast pink-and-gold sunrise sky with long streaming clouds. Dew on the grass, warm rim light on his shoulders. Hope, patience, beginning. No text, no lettering, no letters, no numbers, no captions, no logos, no signage, no watermark, no speech bubbles.</pre>
+      <button class="copy" data-t="p-ch12">複製這一張的提示詞</button>
+    </article>
+
+    <article class="p">
+      <header><span class="tag">ch13</span><h3>尾聲・破曉的山丘</h3></header>
+      <pre id="p-ch13">2D anime illustration, hand-drawn Japanese seinen manga key visual, cel-shaded in the style of Makoto Shinkai backgrounds combined with realistic adult anime character art — flat cel shading, crisp black ink outlines, luminous painted lighting, cinematic composition, NOT photorealistic, NOT a 3D render, NOT a photograph. Night view from outside a house on a quiet hillside street, seen from a distance. One single window glows with a soft warm amber lamp — not harsh, gentle and steady — and inside, the small silhouette of a man sitting at a desk. A large old tree stands beside the house, its leaves rimmed by the window light. The rest of the frame is deep blue-black night with the distant city shimmering far below and a few stars above. Quiet, safe, reassuring, the feeling of a lamp that does not dazzle. No text, no lettering, no letters, no numbers, no captions, no logos, no signage, no watermark, no speech bubbles.</pre>
+      <button class="copy" data-t="p-ch13">複製這一張的提示詞</button>
+    </article>
+
+<footer>
+  <p>《造林》漫畫網頁畫風複製包・可自由取用</p>
+</footer>
+
+</div>
+<script>
+document.querySelectorAll("button.copy").forEach(function(b){
+  b.addEventListener("click",function(){
+    var el=document.getElementById(b.dataset.t);
+    navigator.clipboard.writeText(el.innerText).then(function(){
+      var o=b.textContent;b.textContent="已複製 ✓";b.classList.add("ok");
+      setTimeout(function(){b.textContent=o;b.classList.remove("ok");},1600);
+    });
+  });
+});
+</script>
+</body></html>
